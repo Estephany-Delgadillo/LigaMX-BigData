@@ -48,7 +48,9 @@ El archivo incluye información sobre los equipos, fechas de los partidos, tempo
 
 Durante la limpieza de los datos eliminamos los partidos que no contaban con marcadores válidos y corregimos algunas inconsistencias en los nombres de los equipos.
 
-El archivo original se llama `2016-2024_liga_mx.csv` y debe colocarse en la carpeta `data/raw/` para reproducir el proyecto. Su redistribución queda pendiente de verificar la licencia de la fuente original.
+El archivo original se encuentra en la carpeta `data/raw/` y está disponible bajo la licencia CC0 (dominio público).
+
+Fuente: [Dataset LigaMX en Kaggle](https://www.kaggle.com/datasets/gerardojaimeescareo/ligamx-matches-2016-2022).
 
 ## Desarrollo
 
