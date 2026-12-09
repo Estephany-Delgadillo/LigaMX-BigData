@@ -3,133 +3,77 @@
 **Instituto Politécnico Nacional**  
 Unidad Profesional Interdisciplinaria de Ingeniería Campus Tlaxcala  
 Ingeniería en Inteligencia Artificial  
-Big Data - Proyecto final
+Proyecto final de Big Data
 
-**Integrantes:**
-- Elías Rivera Pedraza
-- Estephany Vanessa Delgadillo Salgado
+**Integrantes**
 
-## 1. Introducción
+Elías Rivera Pedraza  
+Estephany Vanessa Delgadillo Salgado
 
-El presente proyecto consiste en el análisis de resultados históricos de la Liga MX mediante herramientas de Big Data y aprendizaje automático.
+## Sobre el proyecto
 
-Se utilizaron datos correspondientes al periodo 2016-2024 para analizar el rendimiento de los equipos, identificar patrones de comportamiento y evaluar distintos modelos para la predicción de resultados deportivos.
+Este proyecto tiene como objetivo analizar los resultados históricos de la Liga MX y utilizar esta información para predecir posibles resultados de partidos de fútbol.
 
-Para el desarrollo del proyecto se emplearon Hadoop, Hive y Apache Spark. Los resultados obtenidos se presentan mediante gráficas y una interfaz web interactiva.
+Para realizar el proyecto utilizamos Hadoop, Hive y Apache Spark, desde el almacenamiento y procesamiento de los datos hasta el entrenamiento de modelos de aprendizaje automático.
 
-## 2. Objetivos
+También desarrollamos una página web donde se pueden consultar las estadísticas de los equipos, los resultados históricos y las predicciones obtenidas por los diferentes modelos.
 
-### Objetivo general
+## Tecnologías utilizadas
 
-Desarrollar un sistema de almacenamiento, procesamiento y análisis de datos históricos de la Liga MX que permita evaluar modelos predictivos utilizando tecnologías de Big Data.
+| Herramienta | Versión |
+|---|---|
+| Ubuntu | 24.04 |
+| Hadoop | 3.3.6 |
+| Apache Hive | 3.1.3 |
+| Apache Spark | 3.5.10 |
+| Python | 3.12.3 |
 
-### Objetivos específicos
+Para la generación de gráficas y el manejo de datos utilizamos NumPy, Pandas, Matplotlib y SciPy. La página web fue desarrollada con HTML, CSS y JavaScript.
 
-- Almacenar la información original mediante Hadoop HDFS.
-- Realizar la limpieza y transformación de los datos con Apache Spark.
-- Analizar el rendimiento histórico de los equipos mediante Hive.
-- Construir variables predictivas a partir de resultados anteriores.
-- Entrenar y comparar modelos de clasificación.
-- Presentar los resultados mediante un dashboard interactivo.
+## Dataset
 
-## 3. Tecnologías utilizadas
+Trabajamos con un conjunto de datos obtenido de Kaggle que contiene información de partidos de la Liga MX entre 2016 y 2024.
 
-| Herramienta | Versión | Aplicación |
-|---|---|---|
-| Ubuntu | 24.04 | Sistema operativo |
-| Hadoop | 3.3.6 | Almacenamiento y administración de recursos |
-| Hive | 3.1.3 | Consultas y análisis de datos |
-| Spark | 3.5.10 | Procesamiento y aprendizaje automático |
-| Python | 3.12.3 | Desarrollo y visualización |
-| HTML, CSS y JavaScript | - | Interfaz web |
+El archivo incluye información sobre los equipos, fechas de los partidos, temporadas, estadios, árbitros y marcadores.
 
-Se utilizaron también las bibliotecas NumPy, Pandas, Matplotlib y SciPy.
-
-## 4. Conjunto de datos
-
-El dataset fue obtenido de Kaggle y contiene información histórica de partidos de la Liga MX entre 2016 y 2024.
-
-| Característica | Cantidad |
+| Información | Cantidad |
 |---|---:|
-| Registros originales | 2,876 |
+| Partidos originales | 2,876 |
+| Partidos procesados | 2,813 |
+| Registros eliminados | 63 |
 | Columnas originales | 23 |
-| Registros procesados | 2,813 |
-| Registros excluidos | 63 |
 | Equipos | 22 |
 | Temporadas | 9 |
 | Goles registrados | 7,467 |
 
-Durante el procesamiento se eliminaron los registros que no contaban con marcadores válidos. Se conservó el 97.81% de los datos originales.
+Durante la limpieza de los datos eliminamos los partidos que no contaban con marcadores válidos y corregimos algunas inconsistencias en los nombres de los equipos.
 
-El archivo requerido para reproducir el proyecto es:
+El archivo original se llama `2016-2024_liga_mx.csv` y debe colocarse en la carpeta `data/raw/` para reproducir el proyecto. Su redistribución queda pendiente de verificar la licencia de la fuente original.
 
-`2016-2024_liga_mx.csv`
+## Desarrollo
 
-Debe colocarse dentro del directorio `data/raw/`.
+Comenzamos almacenando el dataset original en Hadoop HDFS. Después utilizamos Apache Spark para limpiar y transformar los datos, almacenando los resultados en formato Parquet.
 
-El archivo original no se incluye mientras se verifican sus condiciones de redistribución.
+Con Apache Hive realizamos diferentes consultas para conocer el rendimiento de los equipos, la cantidad de goles por temporada, la ventaja de jugar como local y los resultados de enfrentamientos anteriores.
 
-## 5. Arquitectura del proyecto
+Para la parte predictiva generamos 43 variables utilizando información histórica de cada equipo, como los resultados de sus últimos cinco partidos, el promedio de goles, los puntos obtenidos y los días de descanso.
 
-El sistema se implementó mediante una arquitectura pseudodistribuida utilizando Hadoop HDFS, YARN, Hive y Apache Spark.
+Dividimos los datos cronológicamente para trabajar con información de temporadas anteriores durante el entrenamiento.
 
-```mermaid
-flowchart TD
-    A[Dataset CSV] --> B[Hadoop HDFS]
-    B --> C[Procesamiento con Spark]
-    C --> D[Datos Parquet en HDFS]
-    D --> E[Analisis con Hive]
-    D --> F[Ingenieria de caracteristicas]
-    F --> G[Entrenamiento con Spark MLlib]
-    G --> H[Evaluacion de modelos]
-    E --> I[Resultados y graficas]
-    H --> I
-    I --> J[Dashboard]
-    K[Hadoop YARN] -.-> C
-    K -.-> G
-    K -.-> H
-```
+| Conjunto | Registros |
+|---|---:|
+| Entrenamiento | 2,238 |
+| Validación | 340 |
+| Prueba | 170 |
+| Total | 2,748 |
 
-## 6. Desarrollo del proyecto
+Utilizamos regresión logística, árbol de decisión y Random Forest. En total entrenamos 23 configuraciones diferentes y seleccionamos Random Forest a partir de los resultados del conjunto de validación.
 
-### 6.1. Almacenamiento y procesamiento
+También utilizamos un modelo de referencia para comparar el rendimiento de los algoritmos.
 
-El archivo original fue almacenado en Hadoop HDFS. Posteriormente se realizó la limpieza de los registros, normalización de nombres de equipos y generación de variables relacionadas con los resultados de los partidos.
+## Resultados del análisis
 
-Los datos procesados se almacenaron en formato Parquet, utilizando particiones por temporada.
-
-### 6.2. Análisis mediante Hive
-
-Se desarrollaron consultas HiveQL para obtener información sobre el rendimiento de los equipos, distribución de goles, resultados por temporada, ventaja de localía y enfrentamientos históricos.
-
-### 6.3. Ingeniería de características
-
-Se construyeron 43 variables predictivas considerando información disponible antes de cada partido, como el rendimiento de los últimos cinco encuentros, goles anotados y recibidos, puntos obtenidos, enfrentamientos directos y días de descanso.
-
-### 6.4. Entrenamiento de modelos
-
-Los datos fueron separados cronológicamente para evitar utilizar información de temporadas posteriores durante el entrenamiento.
-
-| Conjunto | Temporadas | Registros |
-|---|---|---:|
-| Entrenamiento | 2016-2022 | 2,238 |
-| Validación | 2023 | 340 |
-| Prueba | 2024 | 170 |
-| Total | | 2,748 |
-
-Se utilizaron tres algoritmos de clasificación:
-
-- Regresión logística.
-- Árbol de decisión.
-- Random Forest.
-
-También se implementó un modelo de referencia basado en la clase mayoritaria.
-
-Se evaluaron 23 configuraciones de hiperparámetros. Random Forest fue seleccionado mediante F1-score macro en el conjunto de validación.
-
-## 7. Resultados
-
-### 7.1. Análisis histórico
+Uno de los resultados que encontramos fue que los equipos locales presentan una mayor cantidad de victorias en comparación con los equipos visitantes.
 
 | Resultado | Partidos | Porcentaje |
 |---|---:|---:|
@@ -139,28 +83,42 @@ Se evaluaron 23 configuraciones de hiperparámetros. Random Forest fue seleccion
 
 ![Distribución de resultados](results/graficas/analisis/grafica01_distribucion_resultados.png)
 
+También analizamos el rendimiento histórico de los equipos considerando sus puntos, victorias, derrotas y goles.
+
 ![Rendimiento de los equipos](results/graficas/analisis/grafica05_ranking_equipos.png)
 
-### 7.2. Evaluación de modelos
+## Resultados de los modelos
 
-Los siguientes resultados corresponden a los 170 partidos del conjunto de prueba.
+Después del entrenamiento evaluamos los modelos utilizando los 170 partidos reservados para la prueba.
 
-| Modelo | Accuracy | F1 macro | AUC macro | Log Loss |
-|---|---:|---:|---:|---:|
-| Baseline | 48.82% | 0.2187 | 0.5000 | 1.0523 |
-| Regresión logística | 50.00% | 0.3791 | 0.5908 | 1.0383 |
-| Árbol de decisión | 42.94% | 0.3901 | 0.5244 | 2.6150 |
-| Random Forest | 44.71% | 0.3700 | 0.5414 | 1.0905 |
+| Modelo | Accuracy | F1 macro | AUC macro |
+|---|---:|---:|---:|
+| Baseline | 48.82% | 0.2187 | 0.5000 |
+| Regresión logística | 50.00% | 0.3791 | 0.5908 |
+| Árbol de decisión | 42.94% | 0.3901 | 0.5244 |
+| Random Forest | 44.71% | 0.3700 | 0.5414 |
 
-La regresión logística obtuvo la mayor exactitud en el conjunto de prueba, mientras que el árbol de decisión obtuvo el mayor F1-score macro.
+La regresión logística obtuvo el mayor porcentaje de aciertos en la prueba, mientras que el árbol de decisión obtuvo el mayor F1 macro.
 
-Random Forest se mantuvo como el modelo seleccionado previamente mediante los resultados del conjunto de validación.
+Random Forest fue el modelo seleccionado previamente durante la validación. En general, los modelos presentaron dificultades para predecir los empates y mostraron una capacidad predictiva moderada.
 
 ![Comparación de modelos](results/graficas/modelos/grafica09_comparacion_modelos.png)
 
 ![Matrices de confusión](results/graficas/modelos/grafica11_matrices_confusion.png)
 
-### 7.3. Validación del sistema
+## Dashboard
+
+Desarrollamos una página web interactiva para presentar los resultados de una manera más sencilla.
+
+Desde esta página se pueden consultar las estadísticas históricas, comparar equipos, revisar enfrentamientos y observar las predicciones de cada modelo.
+
+El dashboard contiene 16 gráficas y 680 predicciones correspondientes a los cuatro métodos evaluados.
+
+Para abrirlo solamente es necesario ejecutar el archivo `dashboard/index.html` desde un navegador. No requiere conexión a Internet para consultar los resultados que ya fueron generados.
+
+## Validación del proyecto
+
+Al finalizar el desarrollo realizamos diferentes comprobaciones para verificar que los datos, modelos y resultados fueran consistentes.
 
 | Componente | Comprobaciones correctas |
 |---|---:|
@@ -169,63 +127,28 @@ Random Forest se mantuvo como el modelo seleccionado previamente mediante los re
 | Dashboard | 109 |
 | Total | 295 |
 
-Se verificó la integridad de los datos, la separación cronológica, la recuperación de los modelos, la reproducción de las predicciones y la consistencia de los resultados.
+También recuperamos los modelos almacenados en Hadoop y comprobamos que podían reproducir sus predicciones sin volver a entrenarlos.
 
-## 8. Dashboard
+## Archivos del proyecto
 
-Se desarrolló una interfaz web para consultar los resultados del proyecto.
-
-La plataforma contiene las siguientes secciones:
-
-- Resumen general.
-- Análisis histórico.
-- Análisis de equipos.
-- Enfrentamientos.
-- Modelos predictivos.
-- Explorador de predicciones.
-- Arquitectura Big Data.
-
-El dashboard contiene 16 gráficas y 680 predicciones correspondientes a los cuatro métodos evaluados sobre 170 partidos.
-
-Para abrir la interfaz:
-
-```bash
-xdg-open dashboard/index.html
-```
-
-También puede abrirse directamente el archivo `index.html` desde cualquier navegador compatible.
-
-La interfaz utiliza resultados previamente generados y no requiere conexión a Internet para su consulta local.
-
-## 9. Estructura del repositorio
-
-| Directorio | Contenido |
+| Carpeta | Contenido |
 |---|---|
-| src | Programas desarrollados en Python y Bash |
-| sql | Consultas realizadas mediante Hive |
-| config | Configuración de variables predictivas |
-| data | Documentación del dataset |
+| src | Código fuente |
+| sql | Consultas de Hive |
+| config | Configuración del proyecto |
+| data | Información del dataset |
 | models | Modelos entrenados |
-| results | Métricas, predicciones y gráficas |
-| dashboard | Interfaz web |
-| docs | Documentación técnica |
+| results | Resultados y gráficas |
+| dashboard | Página web |
+| docs | Documentación |
 
-## 10. Instrucciones de ejecución
+## Ejecución
 
-### Requisitos
+Para ejecutar el proyecto es necesario contar con Hadoop, Hive, Apache Spark, Java y Python.
 
-- Ubuntu 24.04.
-- Hadoop 3.3.6.
-- Hive 3.1.3.
-- Apache Spark 3.5.10.
-- Java 8 y Java 17.
-- Python 3.12.
+Las versiones de las bibliotecas utilizadas se encuentran en `requirements.txt`. La configuración del entorno se encuentra en [docs/entorno.md](docs/entorno.md).
 
-Las dependencias de Python se encuentran en el archivo `requirements.txt`.
-
-La información del entorno se encuentra en [docs/entorno.md](docs/entorno.md).
-
-### Inicio de servicios
+Primero se deben iniciar los servicios de Hadoop.
 
 ```bash
 start-dfs.sh
@@ -233,7 +156,7 @@ start-yarn.sh
 jps
 ```
 
-### Preparación de HDFS
+Después se prepara el almacenamiento y se carga el dataset original.
 
 ```bash
 hdfs dfs -mkdir -p /proyecto_ligaMX/raw
@@ -241,16 +164,11 @@ hdfs dfs -mkdir -p /proyecto_ligaMX/processed
 hdfs dfs -mkdir -p /proyecto_ligaMX/analytics
 hdfs dfs -mkdir -p /proyecto_ligaMX/models
 hdfs dfs -mkdir -p /proyecto_ligaMX/results
+
+hdfs dfs -put -f data/raw/2016-2024_liga_mx.csv /proyecto_ligaMX/raw/
 ```
 
-### Carga del dataset
-
-```bash
-hdfs dfs -put -f data/raw/2016-2024_liga_mx.csv \
-/proyecto_ligaMX/raw/
-```
-
-### Procesamiento
+Para comenzar el procesamiento se utiliza el siguiente comando.
 
 ```bash
 spark-submit \
@@ -265,45 +183,18 @@ spark-submit \
 src/01_procesamiento.py
 ```
 
-### Orden de ejecución
+Después del procesamiento se ejecutan las consultas SQL del 01 al 05 y se continúa con los programas de la carpeta `src`, siguiendo su orden numérico.
 
-| Orden | Archivo |
-|---:|---|
-| 1 | 01_procesamiento.py |
-| 2 | Consultas SQL 01 a 05 |
-| 3 | 02_exportar_analitica.sh |
-| 4 | 03_ingenieria_caracteristicas.py |
-| 5 | 04_entrenamiento_modelos.py |
-| 6 | 05_exportar_metricas.py |
-| 7 | 06_evaluacion_modelos.py |
-| 8 | 07_visualizacion_analitica.py |
-| 9 | 08_visualizacion_modelos.py |
-| 10 | 09_preparar_dashboard.py |
-| 11 | 10_validacion_integral.py |
-| 12 | 11_validacion_predictiva.py |
-| 13 | 12_validacion_dashboard.py |
-| 14 | 13_consolidar_validacion.py |
+Los programas de procesamiento, entrenamiento y evaluación utilizan Spark, mientras que las visualizaciones y el dashboard se generan mediante Python.
 
-Los programas de procesamiento, entrenamiento y evaluación se ejecutan mediante Spark. Los programas de visualización y validación local se ejecutan mediante Python.
+La validación final requiere generar previamente las evidencias de infraestructura y del dataset original. Algunas rutas pueden necesitar ajustes dependiendo de la computadora utilizada.
 
-Para realizar la consolidación final deben generarse previamente las evidencias de infraestructura, integridad del dataset y estado de HDFS y YARN.
+## Conclusiones
 
-Las rutas y configuraciones pueden requerir ajustes dependiendo del entorno de ejecución.
+Con este proyecto pudimos aplicar los conocimientos adquiridos durante el curso de Big Data utilizando información relacionada con el fútbol mexicano.
 
-## 11. Limitaciones
+Aprendimos a trabajar con Hadoop, Hive y Apache Spark dentro de un mismo proyecto, desde el almacenamiento de los datos hasta la generación de predicciones y visualizaciones.
 
-El proyecto se desarrolló utilizando un único nodo físico y un conjunto de datos histórico de tamaño reducido.
+Aunque los modelos no tuvieron una precisión demasiado elevada, conseguimos identificar patrones históricos y comprobar el funcionamiento de todo el sistema.
 
-Los modelos presentaron dificultades para clasificar los empates. Además, el dataset no contiene información detallada sobre lesiones, alineaciones o condiciones individuales de los jugadores.
-
-Como trabajo futuro se propone incorporar nuevas temporadas, ampliar las variables predictivas y utilizar una infraestructura multinodo.
-
-## 12. Conclusiones
-
-Mediante este proyecto se logró implementar un sistema que integra almacenamiento, procesamiento, análisis de datos y aprendizaje automático utilizando tecnologías de Big Data.
-
-Los resultados permitieron identificar patrones históricos de la Liga MX y comparar el desempeño de distintos algoritmos de clasificación.
-
-Aunque la capacidad predictiva de los modelos fue moderada, se comprobó la consistencia de los datos y la reproducibilidad de los resultados mediante 295 comprobaciones automáticas.
-
-La integración de los resultados en un dashboard facilitó la interpretación y consulta de la información obtenida.
+Una de las principales limitaciones fue trabajar con un único nodo físico y una cantidad reducida de datos. En un futuro se podrían incorporar nuevas temporadas, estadísticas de jugadores, alineaciones y otras variables que ayuden a mejorar las predicciones.
