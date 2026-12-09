@@ -1,31 +1,26 @@
-# Dataset Liga MX 2016-2024
+# Dataset Liga MX
 
-## Archivo requerido
+Para este proyecto utilizamos el conjunto de datos LigaMX disponible en Kaggle.
 
-2016-2024_liga_mx.csv
+Fuente:
+https://www.kaggle.com/datasets/gerardojaimeescareo/ligamx-matches-2016-2022
 
-## Características
+Autor de la publicación: gerardojaimeescareo
 
-- Registros: 2876
-- Columnas: 23
-- Periodo: 2016-2024
-- Formato: CSV
-- Fuente de obtención: Kaggle
+Licencia: CC0 1.0 Universal (Public Domain).
 
-## Integridad SHA-256
+Archivo utilizado: 2016-2024_liga_mx.csv
+
+Periodo: 2016-2024.
+
+Registros originales: 2876.
+
+Columnas originales: 23.
+
+El archivo original se encuentra en la carpeta raw.
+
+Los datos procesados se generan mediante Apache Spark y se almacenan en Hadoop HDFS en formato Parquet.
+
+SHA-256 del archivo original:
 
 3c26c4c39c5d87c25d48471c49d6f4a659d506a30b7fe02012bdeaf98ad5fe58
-
-## Ubicación
-
-Colocar el archivo original en:
-
-data/raw/2016-2024_liga_mx.csv
-
-## Redistribución
-
-El archivo original no se incluye mientras no se confirmen
-sus condiciones de redistribución.
-
-Los datos procesados se generan mediante Apache Spark y
-se almacenan en Hadoop HDFS en formato Parquet.
