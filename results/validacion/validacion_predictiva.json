@@ -1,0 +1,809 @@
+{
+    "estado": "CORRECTO",
+    "modelos_recuperados": 3,
+    "modelos_evaluados": 4,
+    "registros_predictivos": 2748,
+    "variables_predictivas": 43,
+    "predicciones_verificadas": 680,
+    "total_comprobaciones": 133,
+    "comprobaciones": [
+        {
+            "comprobacion": "Variables predictivas",
+            "obtenido": 43,
+            "esperado": 43,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Variables predictivas diferentes",
+            "obtenido": 43,
+            "esperado": 43,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Dataset predictivo completo",
+            "obtenido": 2748,
+            "esperado": 2748,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Columnas del dataset completo",
+            "obtenido": 99,
+            "esperado": 99,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "train: registros",
+            "obtenido": 2238,
+            "esperado": 2238,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "train: columnas",
+            "obtenido": 49,
+            "esperado": 49,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "train: identificadores diferentes",
+            "obtenido": 2238,
+            "esperado": 2238,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "train: variables disponibles",
+            "obtenido": 43,
+            "esperado": 43,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "train: caracteristicas invalidas",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "train: etiquetas invalidas",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "validation: registros",
+            "obtenido": 340,
+            "esperado": 340,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "validation: columnas",
+            "obtenido": 49,
+            "esperado": 49,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "validation: identificadores diferentes",
+            "obtenido": 340,
+            "esperado": 340,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "validation: variables disponibles",
+            "obtenido": 43,
+            "esperado": 43,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "validation: caracteristicas invalidas",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "validation: etiquetas invalidas",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "test: registros",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "test: columnas",
+            "obtenido": 49,
+            "esperado": 49,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "test: identificadores diferentes",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "test: variables disponibles",
+            "obtenido": 43,
+            "esperado": 43,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "test: caracteristicas invalidas",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "test: etiquetas invalidas",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "train y validation: identificadores compartidos",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "train anterior a validation",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "train y test: identificadores compartidos",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "train anterior a test",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "validation y test: identificadores compartidos",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "validation anterior a test",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Total de registros divididos",
+            "obtenido": 2748,
+            "esperado": 2748,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Identificadores diferentes en particiones",
+            "obtenido": 2748,
+            "esperado": 2748,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Identificadores ajenos al dataset predictivo",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "train: clase 0",
+            "obtenido": 989,
+            "esperado": 989,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "train: clase 1",
+            "obtenido": 608,
+            "esperado": 608,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "train: clase 2",
+            "obtenido": 641,
+            "esperado": 641,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "validation: clase 0",
+            "obtenido": 154,
+            "esperado": 154,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "validation: clase 1",
+            "obtenido": 89,
+            "esperado": 89,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "validation: clase 2",
+            "obtenido": 97,
+            "esperado": 97,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "test: clase 0",
+            "obtenido": 83,
+            "esperado": 83,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "test: clase 1",
+            "obtenido": 44,
+            "esperado": 44,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "test: clase 2",
+            "obtenido": 43,
+            "esperado": 43,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: etapas del pipeline",
+            "obtenido": 2,
+            "esperado": 2,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: orden de caracteristicas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: numero de clases",
+            "obtenido": 3,
+            "esperado": 3,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: predicciones reproducidas",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: diferencias de prediccion",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: diferencias de probabilidades",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: etapas del pipeline",
+            "obtenido": 2,
+            "esperado": 2,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: orden de caracteristicas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: numero de clases",
+            "obtenido": 3,
+            "esperado": 3,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: predicciones reproducidas",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: diferencias de prediccion",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: diferencias de probabilidades",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: etapas del pipeline",
+            "obtenido": 2,
+            "esperado": 2,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: orden de caracteristicas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: numero de clases",
+            "obtenido": 3,
+            "esperado": 3,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: predicciones reproducidas",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: diferencias de prediccion",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: diferencias de probabilidades",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Modelo seleccionado en validacion",
+            "obtenido": "random_forest",
+            "esperado": "random_forest",
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "baseline: predicciones locales",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "baseline: identificadores diferentes",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "baseline: etiquetas validas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "baseline: predicciones validas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "baseline: probabilidades validas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "baseline: suma de probabilidades",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "baseline: matriz de confusion",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "baseline: aciertos",
+            "obtenido": 83,
+            "esperado": 83,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "baseline: errores",
+            "obtenido": 87,
+            "esperado": 87,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "baseline: accuracy reproducido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "baseline: F1 macro reproducido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "baseline: Log Loss reproducido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "baseline: predicciones HDFS",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "baseline: coincidencia id",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "baseline: coincidencia label",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "baseline: coincidencia prediction",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "baseline: probabilidades local y HDFS",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: predicciones locales",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: identificadores diferentes",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: etiquetas validas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: predicciones validas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: probabilidades validas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: suma de probabilidades",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: matriz de confusion",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: aciertos",
+            "obtenido": 85,
+            "esperado": 85,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: errores",
+            "obtenido": 85,
+            "esperado": 85,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: accuracy reproducido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: F1 macro reproducido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: Log Loss reproducido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: predicciones HDFS",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: coincidencia id",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: coincidencia label",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: coincidencia prediction",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: probabilidades local y HDFS",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: predicciones locales",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: identificadores diferentes",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: etiquetas validas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: predicciones validas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: probabilidades validas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: suma de probabilidades",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: matriz de confusion",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: aciertos",
+            "obtenido": 73,
+            "esperado": 73,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: errores",
+            "obtenido": 97,
+            "esperado": 97,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: accuracy reproducido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: F1 macro reproducido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: Log Loss reproducido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: predicciones HDFS",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: coincidencia id",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: coincidencia label",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: coincidencia prediction",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: probabilidades local y HDFS",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: predicciones locales",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: identificadores diferentes",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: etiquetas validas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: predicciones validas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: probabilidades validas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: suma de probabilidades",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: matriz de confusion",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: aciertos",
+            "obtenido": 76,
+            "esperado": 76,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: errores",
+            "obtenido": 94,
+            "esperado": 94,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: accuracy reproducido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: F1 macro reproducido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: Log Loss reproducido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: predicciones HDFS",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: coincidencia id",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: coincidencia label",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: coincidencia prediction",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: probabilidades local y HDFS",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Total de predicciones verificadas",
+            "obtenido": 680,
+            "esperado": 680,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "experimentos_validacion: registros HDFS",
+            "obtenido": 24,
+            "esperado": 24,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "mejores_modelos_validacion: registros HDFS",
+            "obtenido": 4,
+            "esperado": 4,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "metricas_prueba: registros HDFS",
+            "obtenido": 4,
+            "esperado": 4,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "metricas_clases_prueba: registros HDFS",
+            "obtenido": 12,
+            "esperado": 12,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "importancia_variables: registros HDFS",
+            "obtenido": 86,
+            "esperado": 86,
+            "estado": "CORRECTO"
+        }
+    ]
+}

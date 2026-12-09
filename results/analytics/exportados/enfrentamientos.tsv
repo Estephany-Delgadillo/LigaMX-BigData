@@ -1,0 +1,445 @@
+equipo	rival	partidos	victorias	empates	derrotas	goles_favor	goles_contra
+Atlas	Atlético San Luis	10	4	2	4	16	14
+Atlas	Club América	17	3	4	10	13	26
+Atlas	Club Querétaro	16	10	3	3	27	15
+Atlas	Club Tijuana	18	3	6	9	15	28
+Atlas	Cruz Azul	18	7	4	7	21	23
+Atlas	FC Juárez	10	7	2	1	15	7
+Atlas	Guadalajara Chivas	24	8	5	11	26	33
+Atlas	Jaguares de Chiapas	2	0	0	2	0	2
+Atlas	León	18	4	5	9	21	28
+Atlas	Lobos BUAP	4	1	2	1	5	5
+Atlas	Mazatlán	9	1	3	5	5	11
+Atlas	Monarcas	8	3	0	5	10	12
+Atlas	Monterrey	20	3	4	13	14	33
+Atlas	Necaxa	16	5	6	5	21	16
+Atlas	Pachuca	19	6	3	10	20	24
+Atlas	Puebla	19	8	4	7	23	20
+Atlas	Santos Laguna	17	6	7	4	20	17
+Atlas	Tigres UANL	20	4	8	8	19	24
+Atlas	Toluca	17	3	5	9	19	31
+Atlas	U.N.A.M. - Pumas	18	3	8	7	13	26
+Atlas	Veracruz	7	5	0	2	11	8
+Atlético San Luis	Atlas	10	4	2	4	14	16
+Atlético San Luis	Club América	14	4	0	10	14	27
+Atlético San Luis	Club Querétaro	11	5	2	4	18	14
+Atlético San Luis	Club Tijuana	10	2	5	3	16	14
+Atlético San Luis	Cruz Azul	11	3	2	6	11	17
+Atlético San Luis	FC Juárez	11	3	2	6	15	18
+Atlético San Luis	Guadalajara Chivas	11	4	3	4	13	16
+Atlético San Luis	León	13	5	1	7	18	18
+Atlético San Luis	Mazatlán	9	5	3	1	15	13
+Atlético San Luis	Monarcas	1	0	1	0	1	1
+Atlético San Luis	Monterrey	16	5	5	6	18	24
+Atlético San Luis	Necaxa	11	3	2	6	15	19
+Atlético San Luis	Pachuca	12	3	2	7	14	22
+Atlético San Luis	Puebla	11	6	2	3	18	11
+Atlético San Luis	Santos Laguna	11	3	2	6	13	18
+Atlético San Luis	Tigres UANL	13	1	6	6	10	19
+Atlético San Luis	Toluca	10	2	1	7	9	20
+Atlético San Luis	U.N.A.M. - Pumas	11	4	0	7	14	23
+Atlético San Luis	Veracruz	1	1	0	0	2	1
+Club América	Atlas	17	10	4	3	26	13
+Club América	Atlético San Luis	14	10	0	4	27	14
+Club América	Club Querétaro	17	9	6	2	22	14
+Club América	Club Tijuana	18	10	6	2	32	13
+Club América	Cruz Azul	27	12	10	5	41	27
+Club América	FC Juárez	11	7	2	2	18	10
+Club América	Guadalajara Chivas	24	12	7	5	31	18
+Club América	Jaguares de Chiapas	2	1	0	1	2	2
+Club América	León	20	6	7	7	23	25
+Club América	Lobos BUAP	4	4	0	0	13	3
+Club América	Mazatlán	9	7	1	1	25	7
+Club América	Monarcas	9	5	2	2	14	9
+Club América	Monterrey	21	9	5	7	30	25
+Club América	Necaxa	19	8	7	4	24	22
+Club América	Pachuca	22	9	7	6	40	32
+Club América	Puebla	21	13	6	2	42	21
+Club América	Santos Laguna	18	9	6	3	34	26
+Club América	Tigres UANL	25	11	8	6	35	27
+Club América	Toluca	22	9	6	7	37	32
+Club América	U.N.A.M. - Pumas	23	10	9	4	38	24
+Club América	Veracruz	7	6	1	0	19	4
+Club Querétaro	Atlas	16	3	3	10	15	27
+Club Querétaro	Atlético San Luis	11	4	2	5	14	18
+Club Querétaro	Club América	17	2	6	9	14	22
+Club Querétaro	Club Tijuana	17	6	6	5	23	20
+Club Querétaro	Cruz Azul	18	5	4	9	18	26
+Club Querétaro	FC Juárez	10	5	3	2	15	6
+Club Querétaro	Guadalajara Chivas	16	1	10	5	14	20
+Club Querétaro	Jaguares de Chiapas	2	1	1	0	4	3
+Club Querétaro	León	17	2	3	12	14	39
+Club Querétaro	Lobos BUAP	4	2	0	2	5	7
+Club Querétaro	Mazatlán	9	1	4	4	8	15
+Club Querétaro	Monarcas	8	4	2	2	14	10
+Club Querétaro	Monterrey	17	4	4	9	16	27
+Club Querétaro	Necaxa	20	5	6	9	21	23
+Club Querétaro	Pachuca	17	6	5	6	17	19
+Club Querétaro	Puebla	17	4	7	6	17	20
+Club Querétaro	Santos Laguna	17	5	3	9	20	28
+Club Querétaro	Tigres UANL	16	2	5	9	8	29
+Club Querétaro	Toluca	17	4	5	8	21	30
+Club Querétaro	U.N.A.M. - Pumas	16	5	4	7	19	28
+Club Querétaro	Veracruz	7	3	2	2	12	6
+Club Tijuana	Atlas	18	9	6	3	28	15
+Club Tijuana	Atlético San Luis	10	3	5	2	14	16
+Club Tijuana	Club América	18	2	6	10	13	32
+Club Tijuana	Club Querétaro	17	5	6	6	20	23
+Club Tijuana	Cruz Azul	19	6	4	9	19	27
+Club Tijuana	FC Juárez	10	4	3	3	11	12
+Club Tijuana	Guadalajara Chivas	17	6	3	8	20	19
+Club Tijuana	Jaguares de Chiapas	2	2	0	0	4	1
+Club Tijuana	León	20	7	6	7	27	27
+Club Tijuana	Lobos BUAP	4	2	0	2	7	7
+Club Tijuana	Mazatlán	9	3	2	4	8	10
+Club Tijuana	Monarcas	10	4	2	4	15	14
+Club Tijuana	Monterrey	18	4	7	7	15	31
+Club Tijuana	Necaxa	16	5	5	6	17	21
+Club Tijuana	Pachuca	17	6	2	9	24	37
+Club Tijuana	Puebla	17	8	4	5	32	25
+Club Tijuana	Santos Laguna	17	5	5	7	21	28
+Club Tijuana	Tigres UANL	18	1	3	14	8	31
+Club Tijuana	Toluca	19	8	2	9	22	34
+Club Tijuana	U.N.A.M. - Pumas	16	5	5	6	19	20
+Club Tijuana	Veracruz	7	3	1	3	7	4
+Cruz Azul	Atlas	18	7	4	7	23	21
+Cruz Azul	Atlético San Luis	11	6	2	3	17	11
+Cruz Azul	Club América	27	5	10	12	27	41
+Cruz Azul	Club Querétaro	18	9	4	5	26	18
+Cruz Azul	Club Tijuana	19	9	4	6	27	19
+Cruz Azul	FC Juárez	10	7	2	1	17	6
+Cruz Azul	Guadalajara Chivas	17	9	3	5	23	15
+Cruz Azul	Jaguares de Chiapas	2	2	0	0	5	0
+Cruz Azul	León	17	11	3	3	23	13
+Cruz Azul	Lobos BUAP	4	3	0	1	7	5
+Cruz Azul	Mazatlán	9	5	2	2	13	11
+Cruz Azul	Monarcas	8	4	3	1	15	9
+Cruz Azul	Monterrey	23	7	9	7	31	32
+Cruz Azul	Necaxa	17	8	4	5	21	14
+Cruz Azul	Pachuca	19	9	3	7	28	22
+Cruz Azul	Puebla	16	4	7	5	20	19
+Cruz Azul	Santos Laguna	19	7	5	7	26	28
+Cruz Azul	Tigres UANL	21	8	7	6	23	20
+Cruz Azul	Toluca	19	7	6	6	29	24
+Cruz Azul	U.N.A.M. - Pumas	20	10	5	5	31	24
+Cruz Azul	Veracruz	7	4	2	1	14	9
+FC Juárez	Atlas	10	1	2	7	7	15
+FC Juárez	Atlético San Luis	11	6	2	3	18	15
+FC Juárez	Club América	11	2	2	7	10	18
+FC Juárez	Club Querétaro	10	2	3	5	6	15
+FC Juárez	Club Tijuana	10	3	3	4	12	11
+FC Juárez	Cruz Azul	10	1	2	7	6	17
+FC Juárez	Guadalajara Chivas	11	1	3	7	9	22
+FC Juárez	León	11	1	3	7	7	17
+FC Juárez	Mazatlán	9	5	1	3	14	12
+FC Juárez	Monarcas	2	1	0	1	4	6
+FC Juárez	Monterrey	11	2	1	8	10	26
+FC Juárez	Necaxa	11	3	4	4	9	12
+FC Juárez	Pachuca	10	3	3	4	11	14
+FC Juárez	Puebla	10	3	2	5	12	19
+FC Juárez	Santos Laguna	11	3	2	6	12	20
+FC Juárez	Tigres UANL	11	0	3	8	9	19
+FC Juárez	Toluca	11	5	3	3	15	14
+FC Juárez	U.N.A.M. - Pumas	11	2	4	5	16	16
+FC Juárez	Veracruz	1	1	0	0	2	0
+Guadalajara Chivas	Atlas	24	11	5	8	33	26
+Guadalajara Chivas	Atlético San Luis	11	4	3	4	16	13
+Guadalajara Chivas	Club América	24	5	7	12	18	31
+Guadalajara Chivas	Club Querétaro	16	5	10	1	20	14
+Guadalajara Chivas	Club Tijuana	17	8	3	6	19	20
+Guadalajara Chivas	Cruz Azul	17	5	3	9	15	23
+Guadalajara Chivas	FC Juárez	11	7	3	1	22	9
+Guadalajara Chivas	Jaguares de Chiapas	2	1	0	1	5	4
+Guadalajara Chivas	León	19	8	5	6	24	20
+Guadalajara Chivas	Lobos BUAP	4	1	1	2	3	4
+Guadalajara Chivas	Mazatlán	9	5	2	2	17	10
+Guadalajara Chivas	Monarcas	7	2	1	4	6	8
+Guadalajara Chivas	Monterrey	17	7	5	5	23	22
+Guadalajara Chivas	Necaxa	17	10	5	2	29	16
+Guadalajara Chivas	Pachuca	18	4	8	6	18	22
+Guadalajara Chivas	Puebla	18	6	5	7	23	23
+Guadalajara Chivas	Santos Laguna	16	4	6	6	13	17
+Guadalajara Chivas	Tigres UANL	21	4	6	11	18	33
+Guadalajara Chivas	Toluca	21	6	12	3	24	18
+Guadalajara Chivas	U.N.A.M. - Pumas	19	8	6	5	27	21
+Guadalajara Chivas	Veracruz	7	5	1	1	11	4
+Jaguares de Chiapas	Atlas	2	2	0	0	2	0
+Jaguares de Chiapas	Club América	2	1	0	1	2	2
+Jaguares de Chiapas	Club Querétaro	2	0	1	1	3	4
+Jaguares de Chiapas	Club Tijuana	2	0	0	2	1	4
+Jaguares de Chiapas	Cruz Azul	2	0	0	2	0	5
+Jaguares de Chiapas	Guadalajara Chivas	2	1	0	1	4	5
+Jaguares de Chiapas	León	2	0	2	0	0	0
+Jaguares de Chiapas	Monarcas	2	0	0	2	3	5
+Jaguares de Chiapas	Monterrey	2	0	0	2	2	8
+Jaguares de Chiapas	Necaxa	2	0	2	0	4	4
+Jaguares de Chiapas	Pachuca	2	0	0	2	0	3
+Jaguares de Chiapas	Puebla	2	0	0	2	0	6
+Jaguares de Chiapas	Santos Laguna	2	0	1	1	2	4
+Jaguares de Chiapas	Tigres UANL	2	1	0	1	1	1
+Jaguares de Chiapas	Toluca	2	2	0	0	2	0
+Jaguares de Chiapas	U.N.A.M. - Pumas	2	0	0	2	0	4
+Jaguares de Chiapas	Veracruz	2	0	1	1	1	3
+León	Atlas	18	9	5	4	28	21
+León	Atlético San Luis	13	7	1	5	18	18
+León	Club América	20	7	7	6	25	23
+León	Club Querétaro	17	12	3	2	39	14
+León	Club Tijuana	20	7	6	7	27	27
+León	Cruz Azul	17	3	3	11	13	23
+León	FC Juárez	11	7	3	1	17	7
+León	Guadalajara Chivas	19	6	5	8	20	24
+León	Jaguares de Chiapas	2	0	2	0	0	0
+León	Lobos BUAP	4	2	1	1	6	3
+León	Mazatlán	9	5	2	2	16	13
+León	Monarcas	10	4	3	3	18	16
+León	Monterrey	17	4	5	8	18	30
+León	Necaxa	17	12	3	2	31	16
+León	Pachuca	17	7	3	7	25	25
+León	Puebla	20	10	3	7	31	26
+León	Santos Laguna	18	7	5	6	31	30
+León	Tigres UANL	24	6	8	10	25	33
+León	Toluca	17	6	7	4	30	25
+León	U.N.A.M. - Pumas	19	7	3	9	26	27
+León	Veracruz	7	6	1	0	22	6
+Lobos BUAP	Atlas	4	1	2	1	5	5
+Lobos BUAP	Club América	4	0	0	4	3	13
+Lobos BUAP	Club Querétaro	4	2	0	2	7	5
+Lobos BUAP	Club Tijuana	4	2	0	2	7	7
+Lobos BUAP	Cruz Azul	4	1	0	3	5	7
+Lobos BUAP	Guadalajara Chivas	4	2	1	1	4	3
+Lobos BUAP	León	4	1	1	2	3	6
+Lobos BUAP	Monarcas	4	1	1	2	6	7
+Lobos BUAP	Monterrey	4	1	0	3	3	11
+Lobos BUAP	Necaxa	4	0	0	4	2	10
+Lobos BUAP	Pachuca	4	1	1	2	5	9
+Lobos BUAP	Puebla	4	1	1	2	3	7
+Lobos BUAP	Santos Laguna	4	1	1	2	7	8
+Lobos BUAP	Tigres UANL	4	0	2	2	4	8
+Lobos BUAP	Toluca	4	1	0	3	4	9
+Lobos BUAP	U.N.A.M. - Pumas	4	1	1	2	5	8
+Lobos BUAP	Veracruz	4	4	0	0	9	0
+Mazatlán	Atlas	9	5	3	1	11	5
+Mazatlán	Atlético San Luis	9	1	3	5	13	15
+Mazatlán	Club América	9	1	1	7	7	25
+Mazatlán	Club Querétaro	9	4	4	1	15	8
+Mazatlán	Club Tijuana	9	4	2	3	10	8
+Mazatlán	Cruz Azul	9	2	2	5	11	13
+Mazatlán	FC Juárez	9	3	1	5	12	14
+Mazatlán	Guadalajara Chivas	9	2	2	5	10	17
+Mazatlán	León	9	2	2	5	13	16
+Mazatlán	Monterrey	9	0	3	6	4	13
+Mazatlán	Necaxa	9	2	3	4	8	13
+Mazatlán	Pachuca	9	3	3	3	15	14
+Mazatlán	Puebla	10	2	2	6	13	23
+Mazatlán	Santos Laguna	10	2	2	6	6	14
+Mazatlán	Tigres UANL	9	3	1	5	13	19
+Mazatlán	Toluca	9	2	2	5	10	21
+Mazatlán	U.N.A.M. - Pumas	9	0	5	4	5	14
+Monarcas	Atlas	8	5	0	3	12	10
+Monarcas	Atlético San Luis	1	0	1	0	1	1
+Monarcas	Club América	9	2	2	5	9	14
+Monarcas	Club Querétaro	8	2	2	4	10	14
+Monarcas	Club Tijuana	10	4	2	4	14	15
+Monarcas	Cruz Azul	8	1	3	4	9	15
+Monarcas	FC Juárez	2	1	0	1	6	4
+Monarcas	Guadalajara Chivas	7	4	1	2	8	6
+Monarcas	Jaguares de Chiapas	2	2	0	0	5	3
+Monarcas	León	10	3	3	4	16	18
+Monarcas	Lobos BUAP	4	2	1	1	7	6
+Monarcas	Monterrey	10	1	4	5	10	17
+Monarcas	Necaxa	8	4	2	2	13	11
+Monarcas	Pachuca	7	2	2	3	8	13
+Monarcas	Puebla	7	4	2	1	11	7
+Monarcas	Santos Laguna	7	2	3	2	11	9
+Monarcas	Tigres UANL	7	0	3	4	10	17
+Monarcas	Toluca	12	3	3	6	14	18
+Monarcas	U.N.A.M. - Pumas	8	4	3	1	14	7
+Monarcas	Veracruz	7	5	1	1	12	5
+Monterrey	Atlas	20	13	4	3	33	14
+Monterrey	Atlético San Luis	16	6	5	5	24	18
+Monterrey	Club América	21	7	5	9	25	30
+Monterrey	Club Querétaro	17	9	4	4	27	16
+Monterrey	Club Tijuana	18	7	7	4	31	15
+Monterrey	Cruz Azul	23	7	9	7	32	31
+Monterrey	FC Juárez	11	8	1	2	26	10
+Monterrey	Guadalajara Chivas	17	5	5	7	22	23
+Monterrey	Jaguares de Chiapas	2	2	0	0	8	2
+Monterrey	León	17	8	5	4	30	18
+Monterrey	Lobos BUAP	4	3	0	1	11	3
+Monterrey	Mazatlán	9	6	3	0	13	4
+Monterrey	Monarcas	10	5	4	1	17	10
+Monterrey	Necaxa	21	11	6	4	32	21
+Monterrey	Pachuca	18	11	3	4	29	19
+Monterrey	Puebla	17	7	6	4	23	20
+Monterrey	Santos Laguna	24	11	6	7	44	27
+Monterrey	Tigres UANL	26	7	9	10	26	34
+Monterrey	Toluca	17	7	5	5	25	22
+Monterrey	U.N.A.M. - Pumas	19	12	4	3	31	16
+Monterrey	Veracruz	7	5	1	1	11	2
+Necaxa	Atlas	16	5	6	5	16	21
+Necaxa	Atlético San Luis	11	6	2	3	19	15
+Necaxa	Club América	19	4	7	8	22	24
+Necaxa	Club Querétaro	20	9	6	5	23	21
+Necaxa	Club Tijuana	16	6	5	5	21	17
+Necaxa	Cruz Azul	17	5	4	8	14	21
+Necaxa	FC Juárez	11	4	4	3	12	9
+Necaxa	Guadalajara Chivas	17	2	5	10	16	29
+Necaxa	Jaguares de Chiapas	2	0	2	0	4	4
+Necaxa	León	17	2	3	12	16	31
+Necaxa	Lobos BUAP	4	4	0	0	10	2
+Necaxa	Mazatlán	9	4	3	2	13	8
+Necaxa	Monarcas	8	2	2	4	11	13
+Necaxa	Monterrey	21	4	6	11	21	32
+Necaxa	Pachuca	19	4	7	8	21	31
+Necaxa	Puebla	17	7	5	5	25	19
+Necaxa	Santos Laguna	17	7	2	8	30	28
+Necaxa	Tigres UANL	17	2	6	9	13	26
+Necaxa	Toluca	17	3	7	7	19	28
+Necaxa	U.N.A.M. - Pumas	16	6	5	5	24	21
+Necaxa	Veracruz	7	5	2	0	15	2
+Pachuca	Atlas	19	10	3	6	24	20
+Pachuca	Atlético San Luis	12	7	2	3	22	14
+Pachuca	Club América	22	6	7	9	32	40
+Pachuca	Club Querétaro	17	6	5	6	19	17
+Pachuca	Club Tijuana	17	9	2	6	37	24
+Pachuca	Cruz Azul	19	7	3	9	22	28
+Pachuca	FC Juárez	10	4	3	3	14	11
+Pachuca	Guadalajara Chivas	18	6	8	4	22	18
+Pachuca	Jaguares de Chiapas	2	2	0	0	3	0
+Pachuca	León	17	7	3	7	25	25
+Pachuca	Lobos BUAP	4	2	1	1	9	5
+Pachuca	Mazatlán	9	3	3	3	14	15
+Pachuca	Monarcas	7	3	2	2	13	8
+Pachuca	Monterrey	18	4	3	11	19	29
+Pachuca	Necaxa	19	8	7	4	31	21
+Pachuca	Puebla	17	11	5	1	36	15
+Pachuca	Santos Laguna	19	9	8	2	35	20
+Pachuca	Tigres UANL	21	8	6	7	26	28
+Pachuca	Toluca	18	6	4	8	30	29
+Pachuca	U.N.A.M. - Pumas	20	4	9	7	18	20
+Pachuca	Veracruz	7	5	1	1	21	9
+Puebla	Atlas	19	7	4	8	20	23
+Puebla	Atlético San Luis	11	3	2	6	11	18
+Puebla	Club América	21	2	6	13	21	42
+Puebla	Club Querétaro	17	6	7	4	20	17
+Puebla	Club Tijuana	17	5	4	8	25	32
+Puebla	Cruz Azul	16	5	7	4	19	20
+Puebla	FC Juárez	10	5	2	3	19	12
+Puebla	Guadalajara Chivas	18	7	5	6	23	23
+Puebla	Jaguares de Chiapas	2	2	0	0	6	0
+Puebla	León	20	7	3	10	26	31
+Puebla	Lobos BUAP	4	2	1	1	7	3
+Puebla	Mazatlán	10	6	2	2	23	13
+Puebla	Monarcas	7	1	2	4	7	11
+Puebla	Monterrey	17	4	6	7	20	23
+Puebla	Necaxa	17	5	5	7	19	25
+Puebla	Pachuca	17	1	5	11	15	36
+Puebla	Santos Laguna	19	3	7	9	14	29
+Puebla	Tigres UANL	20	4	6	10	18	34
+Puebla	Toluca	17	7	4	6	25	25
+Puebla	U.N.A.M. - Pumas	16	5	4	7	19	27
+Puebla	Veracruz	7	3	0	4	9	10
+Santos Laguna	Atlas	17	4	7	6	17	20
+Santos Laguna	Atlético San Luis	11	6	2	3	18	13
+Santos Laguna	Club América	18	3	6	9	26	34
+Santos Laguna	Club Querétaro	17	9	3	5	28	20
+Santos Laguna	Club Tijuana	17	7	5	5	28	21
+Santos Laguna	Cruz Azul	19	7	5	7	28	26
+Santos Laguna	FC Juárez	11	6	2	3	20	12
+Santos Laguna	Guadalajara Chivas	16	6	6	4	17	13
+Santos Laguna	Jaguares de Chiapas	2	1	1	0	4	2
+Santos Laguna	León	18	6	5	7	30	31
+Santos Laguna	Lobos BUAP	4	2	1	1	8	7
+Santos Laguna	Mazatlán	10	6	2	2	14	6
+Santos Laguna	Monarcas	7	2	3	2	9	11
+Santos Laguna	Monterrey	24	7	6	11	27	44
+Santos Laguna	Necaxa	17	8	2	7	28	30
+Santos Laguna	Pachuca	19	2	8	9	20	35
+Santos Laguna	Puebla	19	9	7	3	29	14
+Santos Laguna	Tigres UANL	21	5	5	11	18	33
+Santos Laguna	Toluca	22	8	5	9	36	38
+Santos Laguna	U.N.A.M. - Pumas	17	7	4	6	32	24
+Santos Laguna	Veracruz	7	2	3	2	13	10
+Tigres UANL	Atlas	20	8	8	4	24	19
+Tigres UANL	Atlético San Luis	13	6	6	1	19	10
+Tigres UANL	Club América	25	6	8	11	27	35
+Tigres UANL	Club Querétaro	16	9	5	2	29	8
+Tigres UANL	Club Tijuana	18	14	3	1	31	8
+Tigres UANL	Cruz Azul	21	6	7	8	20	23
+Tigres UANL	FC Juárez	11	8	3	0	19	9
+Tigres UANL	Guadalajara Chivas	21	11	6	4	33	18
+Tigres UANL	Jaguares de Chiapas	2	1	0	1	1	1
+Tigres UANL	León	24	10	8	6	33	25
+Tigres UANL	Lobos BUAP	4	2	2	0	8	4
+Tigres UANL	Mazatlán	9	5	1	3	19	13
+Tigres UANL	Monarcas	7	4	3	0	17	10
+Tigres UANL	Monterrey	26	10	9	7	34	26
+Tigres UANL	Necaxa	17	9	6	2	26	13
+Tigres UANL	Pachuca	21	7	6	8	28	26
+Tigres UANL	Puebla	20	10	6	4	34	18
+Tigres UANL	Santos Laguna	21	11	5	5	33	18
+Tigres UANL	Toluca	19	8	2	9	29	25
+Tigres UANL	U.N.A.M. - Pumas	23	12	8	3	44	23
+Tigres UANL	Veracruz	7	6	1	0	16	2
+Toluca	Atlas	17	9	5	3	31	19
+Toluca	Atlético San Luis	10	7	1	2	20	9
+Toluca	Club América	22	7	6	9	32	37
+Toluca	Club Querétaro	17	8	5	4	30	21
+Toluca	Club Tijuana	19	9	2	8	34	22
+Toluca	Cruz Azul	19	6	6	7	24	29
+Toluca	FC Juárez	11	3	3	5	14	15
+Toluca	Guadalajara Chivas	21	3	12	6	18	24
+Toluca	Jaguares de Chiapas	2	0	0	2	0	2
+Toluca	León	17	4	7	6	25	30
+Toluca	Lobos BUAP	4	3	0	1	9	4
+Toluca	Mazatlán	9	5	2	2	21	10
+Toluca	Monarcas	12	6	3	3	18	14
+Toluca	Monterrey	17	5	5	7	22	25
+Toluca	Necaxa	17	7	7	3	28	19
+Toluca	Pachuca	18	8	4	6	29	30
+Toluca	Puebla	17	6	4	7	25	25
+Toluca	Santos Laguna	22	9	5	8	38	36
+Toluca	Tigres UANL	19	9	2	8	25	29
+Toluca	U.N.A.M. - Pumas	18	7	4	7	23	26
+Toluca	Veracruz	7	5	2	0	14	6
+U.N.A.M. - Pumas	Atlas	18	7	8	3	26	13
+U.N.A.M. - Pumas	Atlético San Luis	11	7	0	4	23	14
+U.N.A.M. - Pumas	Club América	23	4	9	10	24	38
+U.N.A.M. - Pumas	Club Querétaro	16	7	4	5	28	19
+U.N.A.M. - Pumas	Club Tijuana	16	6	5	5	20	19
+U.N.A.M. - Pumas	Cruz Azul	20	5	5	10	24	31
+U.N.A.M. - Pumas	FC Juárez	11	5	4	2	16	16
+U.N.A.M. - Pumas	Guadalajara Chivas	19	5	6	8	21	27
+U.N.A.M. - Pumas	Jaguares de Chiapas	2	2	0	0	4	0
+U.N.A.M. - Pumas	León	19	9	3	7	27	26
+U.N.A.M. - Pumas	Lobos BUAP	4	2	1	1	8	5
+U.N.A.M. - Pumas	Mazatlán	9	4	5	0	14	5
+U.N.A.M. - Pumas	Monarcas	8	1	3	4	7	14
+U.N.A.M. - Pumas	Monterrey	19	3	4	12	16	31
+U.N.A.M. - Pumas	Necaxa	16	5	5	6	21	24
+U.N.A.M. - Pumas	Pachuca	20	7	9	4	20	18
+U.N.A.M. - Pumas	Puebla	16	7	4	5	27	19
+U.N.A.M. - Pumas	Santos Laguna	17	6	4	7	24	32
+U.N.A.M. - Pumas	Tigres UANL	23	3	8	12	23	44
+U.N.A.M. - Pumas	Toluca	18	7	4	7	26	23
+U.N.A.M. - Pumas	Veracruz	7	3	1	3	9	6
+Veracruz	Atlas	7	2	0	5	8	11
+Veracruz	Atlético San Luis	1	0	0	1	1	2
+Veracruz	Club América	7	0	1	6	4	19
+Veracruz	Club Querétaro	7	2	2	3	6	12
+Veracruz	Club Tijuana	7	3	1	3	4	7
+Veracruz	Cruz Azul	7	1	2	4	9	14
+Veracruz	FC Juárez	1	0	0	1	0	2
+Veracruz	Guadalajara Chivas	7	1	1	5	4	11
+Veracruz	Jaguares de Chiapas	2	1	1	0	3	1
+Veracruz	León	7	0	1	6	6	22
+Veracruz	Lobos BUAP	4	0	0	4	0	9
+Veracruz	Monarcas	7	1	1	5	5	12
+Veracruz	Monterrey	7	1	1	5	2	11
+Veracruz	Necaxa	7	0	2	5	2	15
+Veracruz	Pachuca	7	1	1	5	9	21
+Veracruz	Puebla	7	4	0	3	10	9
+Veracruz	Santos Laguna	7	2	3	2	10	13
+Veracruz	Tigres UANL	7	0	1	6	2	16
+Veracruz	Toluca	7	0	2	5	6	14
+Veracruz	U.N.A.M. - Pumas	7	3	1	3	6	9

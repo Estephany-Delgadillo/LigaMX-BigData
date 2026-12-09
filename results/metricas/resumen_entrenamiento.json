@@ -1,0 +1,168 @@
+{
+    "semilla": 42,
+    "variables_predictivas": 43,
+    "registros_entrenamiento": 2238,
+    "registros_validacion": 340,
+    "configuraciones_entrenadas": 23,
+    "tiempo_total_busqueda": 98.32952771900091,
+    "baseline": {
+        "modelo": "baseline",
+        "configuracion": {},
+        "tiempo_entrenamiento": 0.0,
+        "tiempo_prediccion": 1.9058853590031504,
+        "accuracy": 0.45294117647058824,
+        "precision_macro": 0.15098039215686274,
+        "recall_macro": 0.3333333333333333,
+        "f1_macro": 0.2078272604588394,
+        "f1_weighted": 0.28240057156465825,
+        "log_loss": 1.0677192156771904,
+        "matriz_confusion": [
+            [
+                154,
+                0,
+                0
+            ],
+            [
+                89,
+                0,
+                0
+            ],
+            [
+                97,
+                0,
+                0
+            ]
+        ]
+    },
+    "mejores_modelos": [
+        {
+            "modelo": "random_forest",
+            "configuracion": {
+                "numTrees": 50,
+                "maxDepth": 12
+            },
+            "tiempo_entrenamiento": 4.666216355999495,
+            "tiempo_prediccion": 0.4218991889974859,
+            "accuracy": 0.45294117647058824,
+            "precision_macro": 0.4095964108092893,
+            "recall_macro": 0.4123560905676045,
+            "f1_macro": 0.4058044959701062,
+            "f1_weighted": 0.4385028220398107,
+            "log_loss": 1.049537441765928,
+            "matriz_confusion": [
+                [
+                    96,
+                    26,
+                    32
+                ],
+                [
+                    41,
+                    17,
+                    31
+                ],
+                [
+                    42,
+                    14,
+                    41
+                ]
+            ]
+        },
+        {
+            "modelo": "decision_tree",
+            "configuracion": {
+                "maxDepth": 8,
+                "minInstancesPerNode": 10
+            },
+            "tiempo_entrenamiento": 1.1939547559995844,
+            "tiempo_prediccion": 0.16391371200006688,
+            "accuracy": 0.4088235294117647,
+            "precision_macro": 0.372148871606278,
+            "recall_macro": 0.3731836910917184,
+            "f1_macro": 0.3712429091900182,
+            "f1_weighted": 0.401650094151373,
+            "log_loss": 1.6241667903311463,
+            "matriz_confusion": [
+                [
+                    87,
+                    30,
+                    37
+                ],
+                [
+                    41,
+                    20,
+                    28
+                ],
+                [
+                    43,
+                    22,
+                    32
+                ]
+            ]
+        },
+        {
+            "modelo": "logistic_regression",
+            "configuracion": {
+                "regParam": 0.001,
+                "elasticNetParam": 0.0,
+                "maxIter": 100
+            },
+            "tiempo_entrenamiento": 9.76999091000107,
+            "tiempo_prediccion": 0.3762173610011814,
+            "accuracy": 0.47352941176470587,
+            "precision_macro": 0.42330755416318383,
+            "recall_macro": 0.39963434380207224,
+            "f1_macro": 0.3615170380556676,
+            "f1_weighted": 0.41280920248480324,
+            "log_loss": 1.04453712618831,
+            "matriz_confusion": [
+                [
+                    122,
+                    3,
+                    29
+                ],
+                [
+                    53,
+                    5,
+                    31
+                ],
+                [
+                    58,
+                    5,
+                    34
+                ]
+            ]
+        }
+    ],
+    "mejor_algoritmo": {
+        "modelo": "random_forest",
+        "configuracion": {
+            "numTrees": 50,
+            "maxDepth": 12
+        },
+        "tiempo_entrenamiento": 4.666216355999495,
+        "tiempo_prediccion": 0.4218991889974859,
+        "accuracy": 0.45294117647058824,
+        "precision_macro": 0.4095964108092893,
+        "recall_macro": 0.4123560905676045,
+        "f1_macro": 0.4058044959701062,
+        "f1_weighted": 0.4385028220398107,
+        "log_loss": 1.049537441765928,
+        "matriz_confusion": [
+            [
+                96,
+                26,
+                32
+            ],
+            [
+                41,
+                17,
+                31
+            ],
+            [
+                42,
+                14,
+                41
+            ]
+        ]
+    }
+}

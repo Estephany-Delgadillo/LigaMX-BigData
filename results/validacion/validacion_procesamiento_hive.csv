@@ -1,0 +1,54 @@
+comprobacion,obtenido,esperado,estado
+Registros originales,2876,2876,CORRECTO
+Columnas originales,23,23,CORRECTO
+Partidos procesados,2813,2813,CORRECTO
+Columnas procesadas,22,22,CORRECTO
+Partidos excluidos,63,63,CORRECTO
+Conservacion de registros,2876,2876,CORRECTO
+Identificadores duplicados,0,0,CORRECTO
+Identificadores compartidos con excluidos,0,0,CORRECTO
+Identificadores originales recuperados,2876,2876,CORRECTO
+Identificadores ajenos al dataset,0,0,CORRECTO
+Equipos diferentes,22,22,CORRECTO
+Temporadas diferentes,9,9,CORRECTO
+Partidos contra el mismo equipo,0,0,CORRECTO
+Marcadores invalidos,0,0,CORRECTO
+Inconsistencias en goles totales,0,0,CORRECTO
+Inconsistencias en diferencia de goles,0,0,CORRECTO
+Etiquetas inconsistentes,0,0,CORRECTO
+Goles locales,4236,4236,CORRECTO
+Goles visitantes,3231,3231,CORRECTO
+Goles totales,7467,7467,CORRECTO
+Maximo de goles en un partido,11,11,CORRECTO
+Victorias locales,1258,1258,CORRECTO
+Empates,761,761,CORRECTO
+Victorias visitantes,794,794,CORRECTO
+Hive: partidos totales,2813,2813,CORRECTO
+Hive: goles totales,7467,7467,CORRECTO
+Hive: goles locales,4236,4236,CORRECTO
+Hive: goles visitantes,3231,3231,CORRECTO
+Hive: resultado Victoria local,1258,1258,CORRECTO
+Hive: resultado Empate,761,761,CORRECTO
+Hive: resultado Victoria visitante,794,794,CORRECTO
+Temporada 2016,334,334,CORRECTO
+Temporada 2017,334,334,CORRECTO
+Temporada 2018,334,334,CORRECTO
+Temporada 2019,275,275,CORRECTO
+Temporada 2020,342,342,CORRECTO
+Temporada 2021,342,342,CORRECTO
+Temporada 2022,342,342,CORRECTO
+Temporada 2023,340,340,CORRECTO
+Temporada 2024,170,170,CORRECTO
+Hive: partidos en distribucion de goles,2813,2813,CORRECTO
+Hive: suma de goles por frecuencia,7467,7467,CORRECTO
+Hive: equipos registrados,22,22,CORRECTO
+Hive: participaciones de equipos,5626,5626,CORRECTO
+Hive: goles a favor,7467,7467,CORRECTO
+Hive: goles en contra,7467,7467,CORRECTO
+Hive: victorias y derrotas,2052,2052,CORRECTO
+Hive: participaciones en empates,1522,1522,CORRECTO
+Hive: partidos por fase,2813,2813,CORRECTO
+Hive: goles por fase,7467,7467,CORRECTO
+Hive: participaciones historicas,5626,5626,CORRECTO
+Hive: participaciones en enfrentamientos,5626,5626,CORRECTO
+Hive: equipos con estadisticas de localia,22,22,CORRECTO

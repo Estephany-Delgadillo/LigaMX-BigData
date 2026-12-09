@@ -1,0 +1,2113 @@
+{
+    "proyecto": "Analisis y prediccion de resultados de la Liga MX",
+    "fecha_validacion": "2026-12-08T18:10:09.297351",
+    "estado_general": "CORRECTO",
+    "infraestructura": {
+        "hdfs": "HEALTHY",
+        "yarn": "RUNNING",
+        "servicios_verificados": 5
+    },
+    "dataset": {
+        "sha256": "3c26c4c39c5d87c25d48471c49d6f4a659d506a30b7fe02012bdeaf98ad5fe58",
+        "integridad": "CORRECTA"
+    },
+    "validaciones": {
+        "Procesamiento y Hive": {
+            "estado": "CORRECTO",
+            "comprobaciones": 53
+        },
+        "Componente predictivo": {
+            "estado": "CORRECTO",
+            "comprobaciones": 133
+        },
+        "Dashboard": {
+            "estado": "CORRECTO",
+            "comprobaciones": 109
+        }
+    },
+    "indicadores": {
+        "partidos_originales": 2876,
+        "partidos_procesados": 2813,
+        "partidos_predictivos": 2748,
+        "equipos": 22,
+        "temporadas": 9,
+        "goles": 7467,
+        "variables_predictivas": 43,
+        "entrenamiento": 2238,
+        "validacion": 340,
+        "prueba": 170,
+        "configuraciones_entrenadas": 23,
+        "tiempo_entrenamiento": 98.32952771900091,
+        "modelo_seleccionado": "random_forest",
+        "total_predicciones": 680,
+        "total_graficas": 16
+    },
+    "total_comprobaciones_componentes": 295,
+    "comprobaciones": [
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Registros originales",
+            "obtenido": 2876,
+            "esperado": 2876,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Columnas originales",
+            "obtenido": 23,
+            "esperado": 23,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Partidos procesados",
+            "obtenido": 2813,
+            "esperado": 2813,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Columnas procesadas",
+            "obtenido": 22,
+            "esperado": 22,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Partidos excluidos",
+            "obtenido": 63,
+            "esperado": 63,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Conservacion de registros",
+            "obtenido": 2876,
+            "esperado": 2876,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Identificadores duplicados",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Identificadores compartidos con excluidos",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Identificadores originales recuperados",
+            "obtenido": 2876,
+            "esperado": 2876,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Identificadores ajenos al dataset",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Equipos diferentes",
+            "obtenido": 22,
+            "esperado": 22,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Temporadas diferentes",
+            "obtenido": 9,
+            "esperado": 9,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Partidos contra el mismo equipo",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Marcadores invalidos",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Inconsistencias en goles totales",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Inconsistencias en diferencia de goles",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Etiquetas inconsistentes",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Goles locales",
+            "obtenido": 4236,
+            "esperado": 4236,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Goles visitantes",
+            "obtenido": 3231,
+            "esperado": 3231,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Goles totales",
+            "obtenido": 7467,
+            "esperado": 7467,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Maximo de goles en un partido",
+            "obtenido": 11,
+            "esperado": 11,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Victorias locales",
+            "obtenido": 1258,
+            "esperado": 1258,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Empates",
+            "obtenido": 761,
+            "esperado": 761,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Victorias visitantes",
+            "obtenido": 794,
+            "esperado": 794,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Hive: partidos totales",
+            "obtenido": 2813,
+            "esperado": 2813,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Hive: goles totales",
+            "obtenido": 7467,
+            "esperado": 7467,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Hive: goles locales",
+            "obtenido": 4236,
+            "esperado": 4236,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Hive: goles visitantes",
+            "obtenido": 3231,
+            "esperado": 3231,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Hive: resultado Victoria local",
+            "obtenido": 1258,
+            "esperado": 1258,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Hive: resultado Empate",
+            "obtenido": 761,
+            "esperado": 761,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Hive: resultado Victoria visitante",
+            "obtenido": 794,
+            "esperado": 794,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Temporada 2016",
+            "obtenido": 334,
+            "esperado": 334,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Temporada 2017",
+            "obtenido": 334,
+            "esperado": 334,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Temporada 2018",
+            "obtenido": 334,
+            "esperado": 334,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Temporada 2019",
+            "obtenido": 275,
+            "esperado": 275,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Temporada 2020",
+            "obtenido": 342,
+            "esperado": 342,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Temporada 2021",
+            "obtenido": 342,
+            "esperado": 342,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Temporada 2022",
+            "obtenido": 342,
+            "esperado": 342,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Temporada 2023",
+            "obtenido": 340,
+            "esperado": 340,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Temporada 2024",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Hive: partidos en distribucion de goles",
+            "obtenido": 2813,
+            "esperado": 2813,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Hive: suma de goles por frecuencia",
+            "obtenido": 7467,
+            "esperado": 7467,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Hive: equipos registrados",
+            "obtenido": 22,
+            "esperado": 22,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Hive: participaciones de equipos",
+            "obtenido": 5626,
+            "esperado": 5626,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Hive: goles a favor",
+            "obtenido": 7467,
+            "esperado": 7467,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Hive: goles en contra",
+            "obtenido": 7467,
+            "esperado": 7467,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Hive: victorias y derrotas",
+            "obtenido": 2052,
+            "esperado": 2052,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Hive: participaciones en empates",
+            "obtenido": 1522,
+            "esperado": 1522,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Hive: partidos por fase",
+            "obtenido": 2813,
+            "esperado": 2813,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Hive: goles por fase",
+            "obtenido": 7467,
+            "esperado": 7467,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Hive: participaciones historicas",
+            "obtenido": 5626,
+            "esperado": 5626,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Hive: participaciones en enfrentamientos",
+            "obtenido": 5626,
+            "esperado": 5626,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Procesamiento y Hive",
+            "comprobacion": "Hive: equipos con estadisticas de localia",
+            "obtenido": 22,
+            "esperado": 22,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "Variables predictivas",
+            "obtenido": 43,
+            "esperado": 43,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "Variables predictivas diferentes",
+            "obtenido": 43,
+            "esperado": 43,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "Dataset predictivo completo",
+            "obtenido": 2748,
+            "esperado": 2748,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "Columnas del dataset completo",
+            "obtenido": 99,
+            "esperado": 99,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "train: registros",
+            "obtenido": 2238,
+            "esperado": 2238,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "train: columnas",
+            "obtenido": 49,
+            "esperado": 49,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "train: identificadores diferentes",
+            "obtenido": 2238,
+            "esperado": 2238,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "train: variables disponibles",
+            "obtenido": 43,
+            "esperado": 43,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "train: caracteristicas invalidas",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "train: etiquetas invalidas",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "validation: registros",
+            "obtenido": 340,
+            "esperado": 340,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "validation: columnas",
+            "obtenido": 49,
+            "esperado": 49,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "validation: identificadores diferentes",
+            "obtenido": 340,
+            "esperado": 340,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "validation: variables disponibles",
+            "obtenido": 43,
+            "esperado": 43,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "validation: caracteristicas invalidas",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "validation: etiquetas invalidas",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "test: registros",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "test: columnas",
+            "obtenido": 49,
+            "esperado": 49,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "test: identificadores diferentes",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "test: variables disponibles",
+            "obtenido": 43,
+            "esperado": 43,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "test: caracteristicas invalidas",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "test: etiquetas invalidas",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "train y validation: identificadores compartidos",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "train anterior a validation",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "train y test: identificadores compartidos",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "train anterior a test",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "validation y test: identificadores compartidos",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "validation anterior a test",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "Total de registros divididos",
+            "obtenido": 2748,
+            "esperado": 2748,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "Identificadores diferentes en particiones",
+            "obtenido": 2748,
+            "esperado": 2748,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "Identificadores ajenos al dataset predictivo",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "train: clase 0",
+            "obtenido": 989,
+            "esperado": 989,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "train: clase 1",
+            "obtenido": 608,
+            "esperado": 608,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "train: clase 2",
+            "obtenido": 641,
+            "esperado": 641,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "validation: clase 0",
+            "obtenido": 154,
+            "esperado": 154,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "validation: clase 1",
+            "obtenido": 89,
+            "esperado": 89,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "validation: clase 2",
+            "obtenido": 97,
+            "esperado": 97,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "test: clase 0",
+            "obtenido": 83,
+            "esperado": 83,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "test: clase 1",
+            "obtenido": 44,
+            "esperado": 44,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "test: clase 2",
+            "obtenido": 43,
+            "esperado": 43,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "logistic_regression: etapas del pipeline",
+            "obtenido": 2,
+            "esperado": 2,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "logistic_regression: orden de caracteristicas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "logistic_regression: numero de clases",
+            "obtenido": 3,
+            "esperado": 3,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "logistic_regression: predicciones reproducidas",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "logistic_regression: diferencias de prediccion",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "logistic_regression: diferencias de probabilidades",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "decision_tree: etapas del pipeline",
+            "obtenido": 2,
+            "esperado": 2,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "decision_tree: orden de caracteristicas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "decision_tree: numero de clases",
+            "obtenido": 3,
+            "esperado": 3,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "decision_tree: predicciones reproducidas",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "decision_tree: diferencias de prediccion",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "decision_tree: diferencias de probabilidades",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "random_forest: etapas del pipeline",
+            "obtenido": 2,
+            "esperado": 2,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "random_forest: orden de caracteristicas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "random_forest: numero de clases",
+            "obtenido": 3,
+            "esperado": 3,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "random_forest: predicciones reproducidas",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "random_forest: diferencias de prediccion",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "random_forest: diferencias de probabilidades",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "Modelo seleccionado en validacion",
+            "obtenido": "random_forest",
+            "esperado": "random_forest",
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "baseline: predicciones locales",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "baseline: identificadores diferentes",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "baseline: etiquetas validas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "baseline: predicciones validas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "baseline: probabilidades validas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "baseline: suma de probabilidades",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "baseline: matriz de confusion",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "baseline: aciertos",
+            "obtenido": 83,
+            "esperado": 83,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "baseline: errores",
+            "obtenido": 87,
+            "esperado": 87,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "baseline: accuracy reproducido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "baseline: F1 macro reproducido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "baseline: Log Loss reproducido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "baseline: predicciones HDFS",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "baseline: coincidencia id",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "baseline: coincidencia label",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "baseline: coincidencia prediction",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "baseline: probabilidades local y HDFS",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "logistic_regression: predicciones locales",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "logistic_regression: identificadores diferentes",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "logistic_regression: etiquetas validas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "logistic_regression: predicciones validas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "logistic_regression: probabilidades validas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "logistic_regression: suma de probabilidades",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "logistic_regression: matriz de confusion",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "logistic_regression: aciertos",
+            "obtenido": 85,
+            "esperado": 85,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "logistic_regression: errores",
+            "obtenido": 85,
+            "esperado": 85,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "logistic_regression: accuracy reproducido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "logistic_regression: F1 macro reproducido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "logistic_regression: Log Loss reproducido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "logistic_regression: predicciones HDFS",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "logistic_regression: coincidencia id",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "logistic_regression: coincidencia label",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "logistic_regression: coincidencia prediction",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "logistic_regression: probabilidades local y HDFS",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "decision_tree: predicciones locales",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "decision_tree: identificadores diferentes",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "decision_tree: etiquetas validas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "decision_tree: predicciones validas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "decision_tree: probabilidades validas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "decision_tree: suma de probabilidades",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "decision_tree: matriz de confusion",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "decision_tree: aciertos",
+            "obtenido": 73,
+            "esperado": 73,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "decision_tree: errores",
+            "obtenido": 97,
+            "esperado": 97,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "decision_tree: accuracy reproducido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "decision_tree: F1 macro reproducido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "decision_tree: Log Loss reproducido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "decision_tree: predicciones HDFS",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "decision_tree: coincidencia id",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "decision_tree: coincidencia label",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "decision_tree: coincidencia prediction",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "decision_tree: probabilidades local y HDFS",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "random_forest: predicciones locales",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "random_forest: identificadores diferentes",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "random_forest: etiquetas validas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "random_forest: predicciones validas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "random_forest: probabilidades validas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "random_forest: suma de probabilidades",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "random_forest: matriz de confusion",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "random_forest: aciertos",
+            "obtenido": 76,
+            "esperado": 76,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "random_forest: errores",
+            "obtenido": 94,
+            "esperado": 94,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "random_forest: accuracy reproducido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "random_forest: F1 macro reproducido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "random_forest: Log Loss reproducido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "random_forest: predicciones HDFS",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "random_forest: coincidencia id",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "random_forest: coincidencia label",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "random_forest: coincidencia prediction",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "random_forest: probabilidades local y HDFS",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "Total de predicciones verificadas",
+            "obtenido": 680,
+            "esperado": 680,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "experimentos_validacion: registros HDFS",
+            "obtenido": 24,
+            "esperado": 24,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "mejores_modelos_validacion: registros HDFS",
+            "obtenido": 4,
+            "esperado": 4,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "metricas_prueba: registros HDFS",
+            "obtenido": 4,
+            "esperado": 4,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "metricas_clases_prueba: registros HDFS",
+            "obtenido": 12,
+            "esperado": 12,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Componente predictivo",
+            "comprobacion": "importancia_variables: registros HDFS",
+            "obtenido": 86,
+            "esperado": 86,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "index.html: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "index.html: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "css/styles.css: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "css/styles.css: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "js/app.js: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "js/app.js: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "data/dashboard_data.json: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "data/dashboard_data.json: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "data/dashboard_data.js: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "data/dashboard_data.js: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "Coincidencia entre JSON y JavaScript",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "partidos_originales",
+            "obtenido": 2876,
+            "esperado": 2876,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "partidos_procesados",
+            "obtenido": 2813,
+            "esperado": 2813,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "partidos_predictivos",
+            "obtenido": 2748,
+            "esperado": 2748,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "equipos",
+            "obtenido": 22,
+            "esperado": 22,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "temporadas",
+            "obtenido": 9,
+            "esperado": 9,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "goles",
+            "obtenido": 7467,
+            "esperado": 7467,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "variables_predictivas",
+            "obtenido": 43,
+            "esperado": 43,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "entrenamiento",
+            "obtenido": 2238,
+            "esperado": 2238,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "validacion",
+            "obtenido": 340,
+            "esperado": 340,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "prueba",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "configuraciones_entrenadas",
+            "obtenido": 23,
+            "esperado": 23,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "modelo_seleccionado",
+            "obtenido": "random_forest",
+            "esperado": "random_forest",
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "total_predicciones",
+            "obtenido": 680,
+            "esperado": 680,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "total_graficas",
+            "obtenido": 16,
+            "esperado": 16,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "Tablas analiticas integradas",
+            "obtenido": 9,
+            "esperado": 9,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "enfrentamientos: registros",
+            "obtenido": 444,
+            "esperado": 444,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "enfrentamientos: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "equipos: registros",
+            "obtenido": 22,
+            "esperado": 22,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "equipos: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "fases: registros",
+            "obtenido": 6,
+            "esperado": 6,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "fases: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "general: registros",
+            "obtenido": 1,
+            "esperado": 1,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "general: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "goles: registros",
+            "obtenido": 11,
+            "esperado": 11,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "goles: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "historico: registros",
+            "obtenido": 163,
+            "esperado": 163,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "historico: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "localia: registros",
+            "obtenido": 22,
+            "esperado": 22,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "localia: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "resultados: registros",
+            "obtenido": 3,
+            "esperado": 3,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "resultados: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "temporadas: registros",
+            "obtenido": 9,
+            "esperado": 9,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "temporadas: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "Tablas de metricas integradas",
+            "obtenido": 5,
+            "esperado": 5,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "experimentos_validacion: registros",
+            "obtenido": 24,
+            "esperado": 24,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "experimentos_validacion: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "mejores_modelos_validacion: registros",
+            "obtenido": 4,
+            "esperado": 4,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "mejores_modelos_validacion: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "metricas_prueba: registros",
+            "obtenido": 4,
+            "esperado": 4,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "metricas_prueba: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "metricas_clases_prueba: registros",
+            "obtenido": 12,
+            "esperado": 12,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "metricas_clases_prueba: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "importancia_variables: registros",
+            "obtenido": 86,
+            "esperado": 86,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "importancia_variables: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "baseline: registros",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "baseline: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "baseline: partidos diferentes",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "baseline: probabilidades correctas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "baseline: aciertos",
+            "obtenido": 83,
+            "esperado": 83,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "logistic_regression: registros",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "logistic_regression: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "logistic_regression: partidos diferentes",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "logistic_regression: probabilidades correctas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "logistic_regression: aciertos",
+            "obtenido": 85,
+            "esperado": 85,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "decision_tree: registros",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "decision_tree: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "decision_tree: partidos diferentes",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "decision_tree: probabilidades correctas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "decision_tree: aciertos",
+            "obtenido": 73,
+            "esperado": 73,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "random_forest: registros",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "random_forest: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "random_forest: partidos diferentes",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "random_forest: probabilidades correctas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "random_forest: aciertos",
+            "obtenido": 76,
+            "esperado": 76,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "Total de predicciones integradas",
+            "obtenido": 680,
+            "esperado": 680,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica01_distribucion_resultados.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica01_distribucion_resultados.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica02_partidos_temporada.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica02_partidos_temporada.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica03_evolucion_goles.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica03_evolucion_goles.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica04_distribucion_goles.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica04_distribucion_goles.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica05_ranking_equipos.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica05_ranking_equipos.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica06_rendimiento_ofensivo_defensivo.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica06_rendimiento_ofensivo_defensivo.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica07_ventaja_localia.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica07_ventaja_localia.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica08_evolucion_equipos.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica08_evolucion_equipos.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica09_comparacion_modelos.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica09_comparacion_modelos.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica10_validacion_vs_prueba.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica10_validacion_vs_prueba.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica11_matrices_confusion.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica11_matrices_confusion.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica12_curvas_roc.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica12_curvas_roc.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica13_auc_logloss.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica13_auc_logloss.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica14_importancia_variables.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica14_importancia_variables.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica15_rendimiento_por_clase.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica15_rendimiento_por_clase.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica16_aciertos_errores.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "grafica16_aciertos_errores.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "componente": "Dashboard",
+            "comprobacion": "Total de graficas integradas",
+            "obtenido": 16,
+            "esperado": 16,
+            "estado": "CORRECTO"
+        }
+    ]
+}

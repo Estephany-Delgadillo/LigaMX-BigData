@@ -1,0 +1,296 @@
+componente,comprobacion,obtenido,esperado,estado
+Procesamiento y Hive,Registros originales,2876,2876,CORRECTO
+Procesamiento y Hive,Columnas originales,23,23,CORRECTO
+Procesamiento y Hive,Partidos procesados,2813,2813,CORRECTO
+Procesamiento y Hive,Columnas procesadas,22,22,CORRECTO
+Procesamiento y Hive,Partidos excluidos,63,63,CORRECTO
+Procesamiento y Hive,Conservacion de registros,2876,2876,CORRECTO
+Procesamiento y Hive,Identificadores duplicados,0,0,CORRECTO
+Procesamiento y Hive,Identificadores compartidos con excluidos,0,0,CORRECTO
+Procesamiento y Hive,Identificadores originales recuperados,2876,2876,CORRECTO
+Procesamiento y Hive,Identificadores ajenos al dataset,0,0,CORRECTO
+Procesamiento y Hive,Equipos diferentes,22,22,CORRECTO
+Procesamiento y Hive,Temporadas diferentes,9,9,CORRECTO
+Procesamiento y Hive,Partidos contra el mismo equipo,0,0,CORRECTO
+Procesamiento y Hive,Marcadores invalidos,0,0,CORRECTO
+Procesamiento y Hive,Inconsistencias en goles totales,0,0,CORRECTO
+Procesamiento y Hive,Inconsistencias en diferencia de goles,0,0,CORRECTO
+Procesamiento y Hive,Etiquetas inconsistentes,0,0,CORRECTO
+Procesamiento y Hive,Goles locales,4236,4236,CORRECTO
+Procesamiento y Hive,Goles visitantes,3231,3231,CORRECTO
+Procesamiento y Hive,Goles totales,7467,7467,CORRECTO
+Procesamiento y Hive,Maximo de goles en un partido,11,11,CORRECTO
+Procesamiento y Hive,Victorias locales,1258,1258,CORRECTO
+Procesamiento y Hive,Empates,761,761,CORRECTO
+Procesamiento y Hive,Victorias visitantes,794,794,CORRECTO
+Procesamiento y Hive,Hive: partidos totales,2813,2813,CORRECTO
+Procesamiento y Hive,Hive: goles totales,7467,7467,CORRECTO
+Procesamiento y Hive,Hive: goles locales,4236,4236,CORRECTO
+Procesamiento y Hive,Hive: goles visitantes,3231,3231,CORRECTO
+Procesamiento y Hive,Hive: resultado Victoria local,1258,1258,CORRECTO
+Procesamiento y Hive,Hive: resultado Empate,761,761,CORRECTO
+Procesamiento y Hive,Hive: resultado Victoria visitante,794,794,CORRECTO
+Procesamiento y Hive,Temporada 2016,334,334,CORRECTO
+Procesamiento y Hive,Temporada 2017,334,334,CORRECTO
+Procesamiento y Hive,Temporada 2018,334,334,CORRECTO
+Procesamiento y Hive,Temporada 2019,275,275,CORRECTO
+Procesamiento y Hive,Temporada 2020,342,342,CORRECTO
+Procesamiento y Hive,Temporada 2021,342,342,CORRECTO
+Procesamiento y Hive,Temporada 2022,342,342,CORRECTO
+Procesamiento y Hive,Temporada 2023,340,340,CORRECTO
+Procesamiento y Hive,Temporada 2024,170,170,CORRECTO
+Procesamiento y Hive,Hive: partidos en distribucion de goles,2813,2813,CORRECTO
+Procesamiento y Hive,Hive: suma de goles por frecuencia,7467,7467,CORRECTO
+Procesamiento y Hive,Hive: equipos registrados,22,22,CORRECTO
+Procesamiento y Hive,Hive: participaciones de equipos,5626,5626,CORRECTO
+Procesamiento y Hive,Hive: goles a favor,7467,7467,CORRECTO
+Procesamiento y Hive,Hive: goles en contra,7467,7467,CORRECTO
+Procesamiento y Hive,Hive: victorias y derrotas,2052,2052,CORRECTO
+Procesamiento y Hive,Hive: participaciones en empates,1522,1522,CORRECTO
+Procesamiento y Hive,Hive: partidos por fase,2813,2813,CORRECTO
+Procesamiento y Hive,Hive: goles por fase,7467,7467,CORRECTO
+Procesamiento y Hive,Hive: participaciones historicas,5626,5626,CORRECTO
+Procesamiento y Hive,Hive: participaciones en enfrentamientos,5626,5626,CORRECTO
+Procesamiento y Hive,Hive: equipos con estadisticas de localia,22,22,CORRECTO
+Componente predictivo,Variables predictivas,43,43,CORRECTO
+Componente predictivo,Variables predictivas diferentes,43,43,CORRECTO
+Componente predictivo,Dataset predictivo completo,2748,2748,CORRECTO
+Componente predictivo,Columnas del dataset completo,99,99,CORRECTO
+Componente predictivo,train: registros,2238,2238,CORRECTO
+Componente predictivo,train: columnas,49,49,CORRECTO
+Componente predictivo,train: identificadores diferentes,2238,2238,CORRECTO
+Componente predictivo,train: variables disponibles,43,43,CORRECTO
+Componente predictivo,train: caracteristicas invalidas,0,0,CORRECTO
+Componente predictivo,train: etiquetas invalidas,0,0,CORRECTO
+Componente predictivo,validation: registros,340,340,CORRECTO
+Componente predictivo,validation: columnas,49,49,CORRECTO
+Componente predictivo,validation: identificadores diferentes,340,340,CORRECTO
+Componente predictivo,validation: variables disponibles,43,43,CORRECTO
+Componente predictivo,validation: caracteristicas invalidas,0,0,CORRECTO
+Componente predictivo,validation: etiquetas invalidas,0,0,CORRECTO
+Componente predictivo,test: registros,170,170,CORRECTO
+Componente predictivo,test: columnas,49,49,CORRECTO
+Componente predictivo,test: identificadores diferentes,170,170,CORRECTO
+Componente predictivo,test: variables disponibles,43,43,CORRECTO
+Componente predictivo,test: caracteristicas invalidas,0,0,CORRECTO
+Componente predictivo,test: etiquetas invalidas,0,0,CORRECTO
+Componente predictivo,train y validation: identificadores compartidos,0,0,CORRECTO
+Componente predictivo,train anterior a validation,True,True,CORRECTO
+Componente predictivo,train y test: identificadores compartidos,0,0,CORRECTO
+Componente predictivo,train anterior a test,True,True,CORRECTO
+Componente predictivo,validation y test: identificadores compartidos,0,0,CORRECTO
+Componente predictivo,validation anterior a test,True,True,CORRECTO
+Componente predictivo,Total de registros divididos,2748,2748,CORRECTO
+Componente predictivo,Identificadores diferentes en particiones,2748,2748,CORRECTO
+Componente predictivo,Identificadores ajenos al dataset predictivo,0,0,CORRECTO
+Componente predictivo,train: clase 0,989,989,CORRECTO
+Componente predictivo,train: clase 1,608,608,CORRECTO
+Componente predictivo,train: clase 2,641,641,CORRECTO
+Componente predictivo,validation: clase 0,154,154,CORRECTO
+Componente predictivo,validation: clase 1,89,89,CORRECTO
+Componente predictivo,validation: clase 2,97,97,CORRECTO
+Componente predictivo,test: clase 0,83,83,CORRECTO
+Componente predictivo,test: clase 1,44,44,CORRECTO
+Componente predictivo,test: clase 2,43,43,CORRECTO
+Componente predictivo,logistic_regression: etapas del pipeline,2,2,CORRECTO
+Componente predictivo,logistic_regression: orden de caracteristicas,True,True,CORRECTO
+Componente predictivo,logistic_regression: numero de clases,3,3,CORRECTO
+Componente predictivo,logistic_regression: predicciones reproducidas,170,170,CORRECTO
+Componente predictivo,logistic_regression: diferencias de prediccion,0,0,CORRECTO
+Componente predictivo,logistic_regression: diferencias de probabilidades,0,0,CORRECTO
+Componente predictivo,decision_tree: etapas del pipeline,2,2,CORRECTO
+Componente predictivo,decision_tree: orden de caracteristicas,True,True,CORRECTO
+Componente predictivo,decision_tree: numero de clases,3,3,CORRECTO
+Componente predictivo,decision_tree: predicciones reproducidas,170,170,CORRECTO
+Componente predictivo,decision_tree: diferencias de prediccion,0,0,CORRECTO
+Componente predictivo,decision_tree: diferencias de probabilidades,0,0,CORRECTO
+Componente predictivo,random_forest: etapas del pipeline,2,2,CORRECTO
+Componente predictivo,random_forest: orden de caracteristicas,True,True,CORRECTO
+Componente predictivo,random_forest: numero de clases,3,3,CORRECTO
+Componente predictivo,random_forest: predicciones reproducidas,170,170,CORRECTO
+Componente predictivo,random_forest: diferencias de prediccion,0,0,CORRECTO
+Componente predictivo,random_forest: diferencias de probabilidades,0,0,CORRECTO
+Componente predictivo,Modelo seleccionado en validacion,random_forest,random_forest,CORRECTO
+Componente predictivo,baseline: predicciones locales,170,170,CORRECTO
+Componente predictivo,baseline: identificadores diferentes,170,170,CORRECTO
+Componente predictivo,baseline: etiquetas validas,True,True,CORRECTO
+Componente predictivo,baseline: predicciones validas,True,True,CORRECTO
+Componente predictivo,baseline: probabilidades validas,True,True,CORRECTO
+Componente predictivo,baseline: suma de probabilidades,True,True,CORRECTO
+Componente predictivo,baseline: matriz de confusion,True,True,CORRECTO
+Componente predictivo,baseline: aciertos,83,83,CORRECTO
+Componente predictivo,baseline: errores,87,87,CORRECTO
+Componente predictivo,baseline: accuracy reproducido,True,True,CORRECTO
+Componente predictivo,baseline: F1 macro reproducido,True,True,CORRECTO
+Componente predictivo,baseline: Log Loss reproducido,True,True,CORRECTO
+Componente predictivo,baseline: predicciones HDFS,170,170,CORRECTO
+Componente predictivo,baseline: coincidencia id,True,True,CORRECTO
+Componente predictivo,baseline: coincidencia label,True,True,CORRECTO
+Componente predictivo,baseline: coincidencia prediction,True,True,CORRECTO
+Componente predictivo,baseline: probabilidades local y HDFS,True,True,CORRECTO
+Componente predictivo,logistic_regression: predicciones locales,170,170,CORRECTO
+Componente predictivo,logistic_regression: identificadores diferentes,170,170,CORRECTO
+Componente predictivo,logistic_regression: etiquetas validas,True,True,CORRECTO
+Componente predictivo,logistic_regression: predicciones validas,True,True,CORRECTO
+Componente predictivo,logistic_regression: probabilidades validas,True,True,CORRECTO
+Componente predictivo,logistic_regression: suma de probabilidades,True,True,CORRECTO
+Componente predictivo,logistic_regression: matriz de confusion,True,True,CORRECTO
+Componente predictivo,logistic_regression: aciertos,85,85,CORRECTO
+Componente predictivo,logistic_regression: errores,85,85,CORRECTO
+Componente predictivo,logistic_regression: accuracy reproducido,True,True,CORRECTO
+Componente predictivo,logistic_regression: F1 macro reproducido,True,True,CORRECTO
+Componente predictivo,logistic_regression: Log Loss reproducido,True,True,CORRECTO
+Componente predictivo,logistic_regression: predicciones HDFS,170,170,CORRECTO
+Componente predictivo,logistic_regression: coincidencia id,True,True,CORRECTO
+Componente predictivo,logistic_regression: coincidencia label,True,True,CORRECTO
+Componente predictivo,logistic_regression: coincidencia prediction,True,True,CORRECTO
+Componente predictivo,logistic_regression: probabilidades local y HDFS,True,True,CORRECTO
+Componente predictivo,decision_tree: predicciones locales,170,170,CORRECTO
+Componente predictivo,decision_tree: identificadores diferentes,170,170,CORRECTO
+Componente predictivo,decision_tree: etiquetas validas,True,True,CORRECTO
+Componente predictivo,decision_tree: predicciones validas,True,True,CORRECTO
+Componente predictivo,decision_tree: probabilidades validas,True,True,CORRECTO
+Componente predictivo,decision_tree: suma de probabilidades,True,True,CORRECTO
+Componente predictivo,decision_tree: matriz de confusion,True,True,CORRECTO
+Componente predictivo,decision_tree: aciertos,73,73,CORRECTO
+Componente predictivo,decision_tree: errores,97,97,CORRECTO
+Componente predictivo,decision_tree: accuracy reproducido,True,True,CORRECTO
+Componente predictivo,decision_tree: F1 macro reproducido,True,True,CORRECTO
+Componente predictivo,decision_tree: Log Loss reproducido,True,True,CORRECTO
+Componente predictivo,decision_tree: predicciones HDFS,170,170,CORRECTO
+Componente predictivo,decision_tree: coincidencia id,True,True,CORRECTO
+Componente predictivo,decision_tree: coincidencia label,True,True,CORRECTO
+Componente predictivo,decision_tree: coincidencia prediction,True,True,CORRECTO
+Componente predictivo,decision_tree: probabilidades local y HDFS,True,True,CORRECTO
+Componente predictivo,random_forest: predicciones locales,170,170,CORRECTO
+Componente predictivo,random_forest: identificadores diferentes,170,170,CORRECTO
+Componente predictivo,random_forest: etiquetas validas,True,True,CORRECTO
+Componente predictivo,random_forest: predicciones validas,True,True,CORRECTO
+Componente predictivo,random_forest: probabilidades validas,True,True,CORRECTO
+Componente predictivo,random_forest: suma de probabilidades,True,True,CORRECTO
+Componente predictivo,random_forest: matriz de confusion,True,True,CORRECTO
+Componente predictivo,random_forest: aciertos,76,76,CORRECTO
+Componente predictivo,random_forest: errores,94,94,CORRECTO
+Componente predictivo,random_forest: accuracy reproducido,True,True,CORRECTO
+Componente predictivo,random_forest: F1 macro reproducido,True,True,CORRECTO
+Componente predictivo,random_forest: Log Loss reproducido,True,True,CORRECTO
+Componente predictivo,random_forest: predicciones HDFS,170,170,CORRECTO
+Componente predictivo,random_forest: coincidencia id,True,True,CORRECTO
+Componente predictivo,random_forest: coincidencia label,True,True,CORRECTO
+Componente predictivo,random_forest: coincidencia prediction,True,True,CORRECTO
+Componente predictivo,random_forest: probabilidades local y HDFS,True,True,CORRECTO
+Componente predictivo,Total de predicciones verificadas,680,680,CORRECTO
+Componente predictivo,experimentos_validacion: registros HDFS,24,24,CORRECTO
+Componente predictivo,mejores_modelos_validacion: registros HDFS,4,4,CORRECTO
+Componente predictivo,metricas_prueba: registros HDFS,4,4,CORRECTO
+Componente predictivo,metricas_clases_prueba: registros HDFS,12,12,CORRECTO
+Componente predictivo,importancia_variables: registros HDFS,86,86,CORRECTO
+Dashboard,index.html: disponible,True,True,CORRECTO
+Dashboard,index.html: contenido,True,True,CORRECTO
+Dashboard,css/styles.css: disponible,True,True,CORRECTO
+Dashboard,css/styles.css: contenido,True,True,CORRECTO
+Dashboard,js/app.js: disponible,True,True,CORRECTO
+Dashboard,js/app.js: contenido,True,True,CORRECTO
+Dashboard,data/dashboard_data.json: disponible,True,True,CORRECTO
+Dashboard,data/dashboard_data.json: contenido,True,True,CORRECTO
+Dashboard,data/dashboard_data.js: disponible,True,True,CORRECTO
+Dashboard,data/dashboard_data.js: contenido,True,True,CORRECTO
+Dashboard,Coincidencia entre JSON y JavaScript,True,True,CORRECTO
+Dashboard,partidos_originales,2876,2876,CORRECTO
+Dashboard,partidos_procesados,2813,2813,CORRECTO
+Dashboard,partidos_predictivos,2748,2748,CORRECTO
+Dashboard,equipos,22,22,CORRECTO
+Dashboard,temporadas,9,9,CORRECTO
+Dashboard,goles,7467,7467,CORRECTO
+Dashboard,variables_predictivas,43,43,CORRECTO
+Dashboard,entrenamiento,2238,2238,CORRECTO
+Dashboard,validacion,340,340,CORRECTO
+Dashboard,prueba,170,170,CORRECTO
+Dashboard,configuraciones_entrenadas,23,23,CORRECTO
+Dashboard,modelo_seleccionado,random_forest,random_forest,CORRECTO
+Dashboard,total_predicciones,680,680,CORRECTO
+Dashboard,total_graficas,16,16,CORRECTO
+Dashboard,Tablas analiticas integradas,9,9,CORRECTO
+Dashboard,enfrentamientos: registros,444,444,CORRECTO
+Dashboard,enfrentamientos: contenido,True,True,CORRECTO
+Dashboard,equipos: registros,22,22,CORRECTO
+Dashboard,equipos: contenido,True,True,CORRECTO
+Dashboard,fases: registros,6,6,CORRECTO
+Dashboard,fases: contenido,True,True,CORRECTO
+Dashboard,general: registros,1,1,CORRECTO
+Dashboard,general: contenido,True,True,CORRECTO
+Dashboard,goles: registros,11,11,CORRECTO
+Dashboard,goles: contenido,True,True,CORRECTO
+Dashboard,historico: registros,163,163,CORRECTO
+Dashboard,historico: contenido,True,True,CORRECTO
+Dashboard,localia: registros,22,22,CORRECTO
+Dashboard,localia: contenido,True,True,CORRECTO
+Dashboard,resultados: registros,3,3,CORRECTO
+Dashboard,resultados: contenido,True,True,CORRECTO
+Dashboard,temporadas: registros,9,9,CORRECTO
+Dashboard,temporadas: contenido,True,True,CORRECTO
+Dashboard,Tablas de metricas integradas,5,5,CORRECTO
+Dashboard,experimentos_validacion: registros,24,24,CORRECTO
+Dashboard,experimentos_validacion: contenido,True,True,CORRECTO
+Dashboard,mejores_modelos_validacion: registros,4,4,CORRECTO
+Dashboard,mejores_modelos_validacion: contenido,True,True,CORRECTO
+Dashboard,metricas_prueba: registros,4,4,CORRECTO
+Dashboard,metricas_prueba: contenido,True,True,CORRECTO
+Dashboard,metricas_clases_prueba: registros,12,12,CORRECTO
+Dashboard,metricas_clases_prueba: contenido,True,True,CORRECTO
+Dashboard,importancia_variables: registros,86,86,CORRECTO
+Dashboard,importancia_variables: contenido,True,True,CORRECTO
+Dashboard,baseline: registros,170,170,CORRECTO
+Dashboard,baseline: contenido,True,True,CORRECTO
+Dashboard,baseline: partidos diferentes,170,170,CORRECTO
+Dashboard,baseline: probabilidades correctas,True,True,CORRECTO
+Dashboard,baseline: aciertos,83,83,CORRECTO
+Dashboard,logistic_regression: registros,170,170,CORRECTO
+Dashboard,logistic_regression: contenido,True,True,CORRECTO
+Dashboard,logistic_regression: partidos diferentes,170,170,CORRECTO
+Dashboard,logistic_regression: probabilidades correctas,True,True,CORRECTO
+Dashboard,logistic_regression: aciertos,85,85,CORRECTO
+Dashboard,decision_tree: registros,170,170,CORRECTO
+Dashboard,decision_tree: contenido,True,True,CORRECTO
+Dashboard,decision_tree: partidos diferentes,170,170,CORRECTO
+Dashboard,decision_tree: probabilidades correctas,True,True,CORRECTO
+Dashboard,decision_tree: aciertos,73,73,CORRECTO
+Dashboard,random_forest: registros,170,170,CORRECTO
+Dashboard,random_forest: contenido,True,True,CORRECTO
+Dashboard,random_forest: partidos diferentes,170,170,CORRECTO
+Dashboard,random_forest: probabilidades correctas,True,True,CORRECTO
+Dashboard,random_forest: aciertos,76,76,CORRECTO
+Dashboard,Total de predicciones integradas,680,680,CORRECTO
+Dashboard,grafica01_distribucion_resultados.png: disponible,True,True,CORRECTO
+Dashboard,grafica01_distribucion_resultados.png: integridad,True,True,CORRECTO
+Dashboard,grafica02_partidos_temporada.png: disponible,True,True,CORRECTO
+Dashboard,grafica02_partidos_temporada.png: integridad,True,True,CORRECTO
+Dashboard,grafica03_evolucion_goles.png: disponible,True,True,CORRECTO
+Dashboard,grafica03_evolucion_goles.png: integridad,True,True,CORRECTO
+Dashboard,grafica04_distribucion_goles.png: disponible,True,True,CORRECTO
+Dashboard,grafica04_distribucion_goles.png: integridad,True,True,CORRECTO
+Dashboard,grafica05_ranking_equipos.png: disponible,True,True,CORRECTO
+Dashboard,grafica05_ranking_equipos.png: integridad,True,True,CORRECTO
+Dashboard,grafica06_rendimiento_ofensivo_defensivo.png: disponible,True,True,CORRECTO
+Dashboard,grafica06_rendimiento_ofensivo_defensivo.png: integridad,True,True,CORRECTO
+Dashboard,grafica07_ventaja_localia.png: disponible,True,True,CORRECTO
+Dashboard,grafica07_ventaja_localia.png: integridad,True,True,CORRECTO
+Dashboard,grafica08_evolucion_equipos.png: disponible,True,True,CORRECTO
+Dashboard,grafica08_evolucion_equipos.png: integridad,True,True,CORRECTO
+Dashboard,grafica09_comparacion_modelos.png: disponible,True,True,CORRECTO
+Dashboard,grafica09_comparacion_modelos.png: integridad,True,True,CORRECTO
+Dashboard,grafica10_validacion_vs_prueba.png: disponible,True,True,CORRECTO
+Dashboard,grafica10_validacion_vs_prueba.png: integridad,True,True,CORRECTO
+Dashboard,grafica11_matrices_confusion.png: disponible,True,True,CORRECTO
+Dashboard,grafica11_matrices_confusion.png: integridad,True,True,CORRECTO
+Dashboard,grafica12_curvas_roc.png: disponible,True,True,CORRECTO
+Dashboard,grafica12_curvas_roc.png: integridad,True,True,CORRECTO
+Dashboard,grafica13_auc_logloss.png: disponible,True,True,CORRECTO
+Dashboard,grafica13_auc_logloss.png: integridad,True,True,CORRECTO
+Dashboard,grafica14_importancia_variables.png: disponible,True,True,CORRECTO
+Dashboard,grafica14_importancia_variables.png: integridad,True,True,CORRECTO
+Dashboard,grafica15_rendimiento_por_clase.png: disponible,True,True,CORRECTO
+Dashboard,grafica15_rendimiento_por_clase.png: integridad,True,True,CORRECTO
+Dashboard,grafica16_aciertos_errores.png: disponible,True,True,CORRECTO
+Dashboard,grafica16_aciertos_errores.png: integridad,True,True,CORRECTO
+Dashboard,Total de graficas integradas,16,16,CORRECTO

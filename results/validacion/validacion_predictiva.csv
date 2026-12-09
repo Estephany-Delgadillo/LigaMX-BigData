@@ -1,0 +1,134 @@
+comprobacion,obtenido,esperado,estado
+Variables predictivas,43,43,CORRECTO
+Variables predictivas diferentes,43,43,CORRECTO
+Dataset predictivo completo,2748,2748,CORRECTO
+Columnas del dataset completo,99,99,CORRECTO
+train: registros,2238,2238,CORRECTO
+train: columnas,49,49,CORRECTO
+train: identificadores diferentes,2238,2238,CORRECTO
+train: variables disponibles,43,43,CORRECTO
+train: caracteristicas invalidas,0,0,CORRECTO
+train: etiquetas invalidas,0,0,CORRECTO
+validation: registros,340,340,CORRECTO
+validation: columnas,49,49,CORRECTO
+validation: identificadores diferentes,340,340,CORRECTO
+validation: variables disponibles,43,43,CORRECTO
+validation: caracteristicas invalidas,0,0,CORRECTO
+validation: etiquetas invalidas,0,0,CORRECTO
+test: registros,170,170,CORRECTO
+test: columnas,49,49,CORRECTO
+test: identificadores diferentes,170,170,CORRECTO
+test: variables disponibles,43,43,CORRECTO
+test: caracteristicas invalidas,0,0,CORRECTO
+test: etiquetas invalidas,0,0,CORRECTO
+train y validation: identificadores compartidos,0,0,CORRECTO
+train anterior a validation,True,True,CORRECTO
+train y test: identificadores compartidos,0,0,CORRECTO
+train anterior a test,True,True,CORRECTO
+validation y test: identificadores compartidos,0,0,CORRECTO
+validation anterior a test,True,True,CORRECTO
+Total de registros divididos,2748,2748,CORRECTO
+Identificadores diferentes en particiones,2748,2748,CORRECTO
+Identificadores ajenos al dataset predictivo,0,0,CORRECTO
+train: clase 0,989,989,CORRECTO
+train: clase 1,608,608,CORRECTO
+train: clase 2,641,641,CORRECTO
+validation: clase 0,154,154,CORRECTO
+validation: clase 1,89,89,CORRECTO
+validation: clase 2,97,97,CORRECTO
+test: clase 0,83,83,CORRECTO
+test: clase 1,44,44,CORRECTO
+test: clase 2,43,43,CORRECTO
+logistic_regression: etapas del pipeline,2,2,CORRECTO
+logistic_regression: orden de caracteristicas,True,True,CORRECTO
+logistic_regression: numero de clases,3,3,CORRECTO
+logistic_regression: predicciones reproducidas,170,170,CORRECTO
+logistic_regression: diferencias de prediccion,0,0,CORRECTO
+logistic_regression: diferencias de probabilidades,0,0,CORRECTO
+decision_tree: etapas del pipeline,2,2,CORRECTO
+decision_tree: orden de caracteristicas,True,True,CORRECTO
+decision_tree: numero de clases,3,3,CORRECTO
+decision_tree: predicciones reproducidas,170,170,CORRECTO
+decision_tree: diferencias de prediccion,0,0,CORRECTO
+decision_tree: diferencias de probabilidades,0,0,CORRECTO
+random_forest: etapas del pipeline,2,2,CORRECTO
+random_forest: orden de caracteristicas,True,True,CORRECTO
+random_forest: numero de clases,3,3,CORRECTO
+random_forest: predicciones reproducidas,170,170,CORRECTO
+random_forest: diferencias de prediccion,0,0,CORRECTO
+random_forest: diferencias de probabilidades,0,0,CORRECTO
+Modelo seleccionado en validacion,random_forest,random_forest,CORRECTO
+baseline: predicciones locales,170,170,CORRECTO
+baseline: identificadores diferentes,170,170,CORRECTO
+baseline: etiquetas validas,True,True,CORRECTO
+baseline: predicciones validas,True,True,CORRECTO
+baseline: probabilidades validas,True,True,CORRECTO
+baseline: suma de probabilidades,True,True,CORRECTO
+baseline: matriz de confusion,True,True,CORRECTO
+baseline: aciertos,83,83,CORRECTO
+baseline: errores,87,87,CORRECTO
+baseline: accuracy reproducido,True,True,CORRECTO
+baseline: F1 macro reproducido,True,True,CORRECTO
+baseline: Log Loss reproducido,True,True,CORRECTO
+baseline: predicciones HDFS,170,170,CORRECTO
+baseline: coincidencia id,True,True,CORRECTO
+baseline: coincidencia label,True,True,CORRECTO
+baseline: coincidencia prediction,True,True,CORRECTO
+baseline: probabilidades local y HDFS,True,True,CORRECTO
+logistic_regression: predicciones locales,170,170,CORRECTO
+logistic_regression: identificadores diferentes,170,170,CORRECTO
+logistic_regression: etiquetas validas,True,True,CORRECTO
+logistic_regression: predicciones validas,True,True,CORRECTO
+logistic_regression: probabilidades validas,True,True,CORRECTO
+logistic_regression: suma de probabilidades,True,True,CORRECTO
+logistic_regression: matriz de confusion,True,True,CORRECTO
+logistic_regression: aciertos,85,85,CORRECTO
+logistic_regression: errores,85,85,CORRECTO
+logistic_regression: accuracy reproducido,True,True,CORRECTO
+logistic_regression: F1 macro reproducido,True,True,CORRECTO
+logistic_regression: Log Loss reproducido,True,True,CORRECTO
+logistic_regression: predicciones HDFS,170,170,CORRECTO
+logistic_regression: coincidencia id,True,True,CORRECTO
+logistic_regression: coincidencia label,True,True,CORRECTO
+logistic_regression: coincidencia prediction,True,True,CORRECTO
+logistic_regression: probabilidades local y HDFS,True,True,CORRECTO
+decision_tree: predicciones locales,170,170,CORRECTO
+decision_tree: identificadores diferentes,170,170,CORRECTO
+decision_tree: etiquetas validas,True,True,CORRECTO
+decision_tree: predicciones validas,True,True,CORRECTO
+decision_tree: probabilidades validas,True,True,CORRECTO
+decision_tree: suma de probabilidades,True,True,CORRECTO
+decision_tree: matriz de confusion,True,True,CORRECTO
+decision_tree: aciertos,73,73,CORRECTO
+decision_tree: errores,97,97,CORRECTO
+decision_tree: accuracy reproducido,True,True,CORRECTO
+decision_tree: F1 macro reproducido,True,True,CORRECTO
+decision_tree: Log Loss reproducido,True,True,CORRECTO
+decision_tree: predicciones HDFS,170,170,CORRECTO
+decision_tree: coincidencia id,True,True,CORRECTO
+decision_tree: coincidencia label,True,True,CORRECTO
+decision_tree: coincidencia prediction,True,True,CORRECTO
+decision_tree: probabilidades local y HDFS,True,True,CORRECTO
+random_forest: predicciones locales,170,170,CORRECTO
+random_forest: identificadores diferentes,170,170,CORRECTO
+random_forest: etiquetas validas,True,True,CORRECTO
+random_forest: predicciones validas,True,True,CORRECTO
+random_forest: probabilidades validas,True,True,CORRECTO
+random_forest: suma de probabilidades,True,True,CORRECTO
+random_forest: matriz de confusion,True,True,CORRECTO
+random_forest: aciertos,76,76,CORRECTO
+random_forest: errores,94,94,CORRECTO
+random_forest: accuracy reproducido,True,True,CORRECTO
+random_forest: F1 macro reproducido,True,True,CORRECTO
+random_forest: Log Loss reproducido,True,True,CORRECTO
+random_forest: predicciones HDFS,170,170,CORRECTO
+random_forest: coincidencia id,True,True,CORRECTO
+random_forest: coincidencia label,True,True,CORRECTO
+random_forest: coincidencia prediction,True,True,CORRECTO
+random_forest: probabilidades local y HDFS,True,True,CORRECTO
+Total de predicciones verificadas,680,680,CORRECTO
+experimentos_validacion: registros HDFS,24,24,CORRECTO
+mejores_modelos_validacion: registros HDFS,4,4,CORRECTO
+metricas_prueba: registros HDFS,4,4,CORRECTO
+metricas_clases_prueba: registros HDFS,12,12,CORRECTO
+importancia_variables: registros HDFS,86,86,CORRECTO

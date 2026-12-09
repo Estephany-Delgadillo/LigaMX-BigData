@@ -1,0 +1,243 @@
+{
+    "modelo_seleccionado_en_validacion": "random_forest",
+    "registros_prueba": 170,
+    "variables_predictivas": 43,
+    "resultados": [
+        {
+            "modelo": "baseline",
+            "tiempo_prediccion": 2.976897527998517,
+            "accuracy": 0.48823529411764705,
+            "precision_macro": 0.1627450980392157,
+            "recall_macro": 0.3333333333333333,
+            "f1_macro": 0.21870882740447958,
+            "f1_weighted": 0.32034410602185537,
+            "log_loss": 1.0522579419378406,
+            "auc_macro": 0.5,
+            "predicciones_correctas": 83,
+            "predicciones_incorrectas": 87,
+            "matriz_confusion": [
+                [
+                    83,
+                    0,
+                    0
+                ],
+                [
+                    44,
+                    0,
+                    0
+                ],
+                [
+                    43,
+                    0,
+                    0
+                ]
+            ],
+            "metricas_clases": [
+                {
+                    "clase": 0,
+                    "resultado": "Victoria local",
+                    "precision": 0.48823529411764705,
+                    "recall": 1.0,
+                    "f1": 0.6561264822134387,
+                    "soporte": 83,
+                    "auc_roc": 0.5
+                },
+                {
+                    "clase": 1,
+                    "resultado": "Empate",
+                    "precision": 0.0,
+                    "recall": 0.0,
+                    "f1": 0.0,
+                    "soporte": 44,
+                    "auc_roc": 0.5
+                },
+                {
+                    "clase": 2,
+                    "resultado": "Victoria visitante",
+                    "precision": 0.0,
+                    "recall": 0.0,
+                    "f1": 0.0,
+                    "soporte": 43,
+                    "auc_roc": 0.5
+                }
+            ]
+        },
+        {
+            "modelo": "logistic_regression",
+            "tiempo_prediccion": 0.8474737949982227,
+            "accuracy": 0.5,
+            "precision_macro": 0.4240846781190352,
+            "recall_macro": 0.41946644930674076,
+            "f1_macro": 0.3791055145462441,
+            "f1_weighted": 0.44180623738857244,
+            "log_loss": 1.0382703357439187,
+            "auc_macro": 0.5908237130462474,
+            "predicciones_correctas": 85,
+            "predicciones_incorrectas": 85,
+            "matriz_confusion": [
+                [
+                    64,
+                    2,
+                    17
+                ],
+                [
+                    27,
+                    2,
+                    15
+                ],
+                [
+                    22,
+                    2,
+                    19
+                ]
+            ],
+            "metricas_clases": [
+                {
+                    "clase": 0,
+                    "resultado": "Victoria local",
+                    "precision": 0.5663716814159292,
+                    "recall": 0.7710843373493976,
+                    "f1": 0.653061224489796,
+                    "soporte": 83,
+                    "auc_roc": 0.6140423764021604
+                },
+                {
+                    "clase": 1,
+                    "resultado": "Empate",
+                    "precision": 0.3333333333333333,
+                    "recall": 0.045454545454545456,
+                    "f1": 0.08,
+                    "soporte": 44,
+                    "auc_roc": 0.5279581529581528
+                },
+                {
+                    "clase": 2,
+                    "resultado": "Victoria visitante",
+                    "precision": 0.37254901960784315,
+                    "recall": 0.4418604651162791,
+                    "f1": 0.4042553191489362,
+                    "soporte": 43,
+                    "auc_roc": 0.6304706097784291
+                }
+            ]
+        },
+        {
+            "modelo": "decision_tree",
+            "tiempo_prediccion": 0.44051386099818046,
+            "accuracy": 0.4294117647058823,
+            "precision_macro": 0.3910875461295629,
+            "recall_macro": 0.3921032969085645,
+            "f1_macro": 0.39014837819185644,
+            "f1_weighted": 0.4265229570088905,
+            "log_loss": 2.6149987608425085,
+            "auc_macro": 0.5243599447268701,
+            "predicciones_correctas": 73,
+            "predicciones_incorrectas": 97,
+            "matriz_confusion": [
+                [
+                    46,
+                    18,
+                    19
+                ],
+                [
+                    19,
+                    11,
+                    14
+                ],
+                [
+                    20,
+                    7,
+                    16
+                ]
+            ],
+            "metricas_clases": [
+                {
+                    "clase": 0,
+                    "resultado": "Victoria local",
+                    "precision": 0.5411764705882353,
+                    "recall": 0.5542168674698795,
+                    "f1": 0.5476190476190476,
+                    "soporte": 83,
+                    "auc_roc": 0.558440659188478
+                },
+                {
+                    "clase": 1,
+                    "resultado": "Empate",
+                    "precision": 0.3055555555555556,
+                    "recall": 0.25,
+                    "f1": 0.275,
+                    "soporte": 44,
+                    "auc_roc": 0.5127164502164503
+                },
+                {
+                    "clase": 2,
+                    "resultado": "Victoria visitante",
+                    "precision": 0.32653061224489793,
+                    "recall": 0.37209302325581395,
+                    "f1": 0.34782608695652173,
+                    "soporte": 43,
+                    "auc_roc": 0.5019227247756821
+                }
+            ]
+        },
+        {
+            "modelo": "random_forest",
+            "tiempo_prediccion": 0.6470605880022049,
+            "accuracy": 0.4470588235294118,
+            "precision_macro": 0.36422902494331066,
+            "recall_macro": 0.38670538390347864,
+            "f1_macro": 0.36997884576695106,
+            "f1_weighted": 0.4218371851628079,
+            "log_loss": 1.0905285309238857,
+            "auc_macro": 0.5414156908660424,
+            "predicciones_correctas": 76,
+            "predicciones_incorrectas": 94,
+            "matriz_confusion": [
+                [
+                    54,
+                    12,
+                    17
+                ],
+                [
+                    27,
+                    4,
+                    13
+                ],
+                [
+                    17,
+                    8,
+                    18
+                ]
+            ],
+            "metricas_clases": [
+                {
+                    "clase": 0,
+                    "resultado": "Victoria local",
+                    "precision": 0.5510204081632653,
+                    "recall": 0.6506024096385542,
+                    "f1": 0.5966850828729281,
+                    "soporte": 83,
+                    "auc_roc": 0.5759590084475834
+                },
+                {
+                    "clase": 1,
+                    "resultado": "Empate",
+                    "precision": 0.16666666666666666,
+                    "recall": 0.09090909090909091,
+                    "f1": 0.11764705882352942,
+                    "soporte": 44,
+                    "auc_roc": 0.41323953823953824
+                },
+                {
+                    "clase": 2,
+                    "resultado": "Victoria visitante",
+                    "precision": 0.375,
+                    "recall": 0.4186046511627907,
+                    "f1": 0.3956043956043956,
+                    "soporte": 43,
+                    "auc_roc": 0.6350485259110055
+                }
+            ]
+        }
+    ]
+}

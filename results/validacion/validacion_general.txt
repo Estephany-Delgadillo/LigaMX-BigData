@@ -1,0 +1,40 @@
+PROYECTO FINAL DE BIG DATA
+Analisis y prediccion de resultados de la Liga MX
+
+REPORTE GENERAL DE VALIDACION
+
+Infraestructura Hadoop: CORRECTA
+Integridad HDFS: CORRECTA
+Estado de YARN: CORRECTO
+Integridad del dataset: CORRECTA
+
+Procesamiento y Hive: CORRECTO
+Comprobaciones: 53
+
+Componente predictivo: CORRECTO
+Comprobaciones: 133
+
+Dashboard: CORRECTO
+Comprobaciones: 109
+
+INDICADORES GENERALES
+
+partidos_originales: 2876
+partidos_procesados: 2813
+partidos_predictivos: 2748
+equipos: 22
+temporadas: 9
+goles: 7467
+variables_predictivas: 43
+entrenamiento: 2238
+validacion: 340
+prueba: 170
+configuraciones_entrenadas: 23
+tiempo_entrenamiento: 98.32952771900091
+modelo_seleccionado: random_forest
+total_predicciones: 680
+total_graficas: 16
+
+Total de comprobaciones de componentes: 295
+Estado general del proyecto: CORRECTO
+VALIDACION INTEGRAL COMPLETADA

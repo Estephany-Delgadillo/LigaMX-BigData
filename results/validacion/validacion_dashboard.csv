@@ -1,0 +1,110 @@
+comprobacion,obtenido,esperado,estado
+index.html: disponible,True,True,CORRECTO
+index.html: contenido,True,True,CORRECTO
+css/styles.css: disponible,True,True,CORRECTO
+css/styles.css: contenido,True,True,CORRECTO
+js/app.js: disponible,True,True,CORRECTO
+js/app.js: contenido,True,True,CORRECTO
+data/dashboard_data.json: disponible,True,True,CORRECTO
+data/dashboard_data.json: contenido,True,True,CORRECTO
+data/dashboard_data.js: disponible,True,True,CORRECTO
+data/dashboard_data.js: contenido,True,True,CORRECTO
+Coincidencia entre JSON y JavaScript,True,True,CORRECTO
+partidos_originales,2876,2876,CORRECTO
+partidos_procesados,2813,2813,CORRECTO
+partidos_predictivos,2748,2748,CORRECTO
+equipos,22,22,CORRECTO
+temporadas,9,9,CORRECTO
+goles,7467,7467,CORRECTO
+variables_predictivas,43,43,CORRECTO
+entrenamiento,2238,2238,CORRECTO
+validacion,340,340,CORRECTO
+prueba,170,170,CORRECTO
+configuraciones_entrenadas,23,23,CORRECTO
+modelo_seleccionado,random_forest,random_forest,CORRECTO
+total_predicciones,680,680,CORRECTO
+total_graficas,16,16,CORRECTO
+Tablas analiticas integradas,9,9,CORRECTO
+enfrentamientos: registros,444,444,CORRECTO
+enfrentamientos: contenido,True,True,CORRECTO
+equipos: registros,22,22,CORRECTO
+equipos: contenido,True,True,CORRECTO
+fases: registros,6,6,CORRECTO
+fases: contenido,True,True,CORRECTO
+general: registros,1,1,CORRECTO
+general: contenido,True,True,CORRECTO
+goles: registros,11,11,CORRECTO
+goles: contenido,True,True,CORRECTO
+historico: registros,163,163,CORRECTO
+historico: contenido,True,True,CORRECTO
+localia: registros,22,22,CORRECTO
+localia: contenido,True,True,CORRECTO
+resultados: registros,3,3,CORRECTO
+resultados: contenido,True,True,CORRECTO
+temporadas: registros,9,9,CORRECTO
+temporadas: contenido,True,True,CORRECTO
+Tablas de metricas integradas,5,5,CORRECTO
+experimentos_validacion: registros,24,24,CORRECTO
+experimentos_validacion: contenido,True,True,CORRECTO
+mejores_modelos_validacion: registros,4,4,CORRECTO
+mejores_modelos_validacion: contenido,True,True,CORRECTO
+metricas_prueba: registros,4,4,CORRECTO
+metricas_prueba: contenido,True,True,CORRECTO
+metricas_clases_prueba: registros,12,12,CORRECTO
+metricas_clases_prueba: contenido,True,True,CORRECTO
+importancia_variables: registros,86,86,CORRECTO
+importancia_variables: contenido,True,True,CORRECTO
+baseline: registros,170,170,CORRECTO
+baseline: contenido,True,True,CORRECTO
+baseline: partidos diferentes,170,170,CORRECTO
+baseline: probabilidades correctas,True,True,CORRECTO
+baseline: aciertos,83,83,CORRECTO
+logistic_regression: registros,170,170,CORRECTO
+logistic_regression: contenido,True,True,CORRECTO
+logistic_regression: partidos diferentes,170,170,CORRECTO
+logistic_regression: probabilidades correctas,True,True,CORRECTO
+logistic_regression: aciertos,85,85,CORRECTO
+decision_tree: registros,170,170,CORRECTO
+decision_tree: contenido,True,True,CORRECTO
+decision_tree: partidos diferentes,170,170,CORRECTO
+decision_tree: probabilidades correctas,True,True,CORRECTO
+decision_tree: aciertos,73,73,CORRECTO
+random_forest: registros,170,170,CORRECTO
+random_forest: contenido,True,True,CORRECTO
+random_forest: partidos diferentes,170,170,CORRECTO
+random_forest: probabilidades correctas,True,True,CORRECTO
+random_forest: aciertos,76,76,CORRECTO
+Total de predicciones integradas,680,680,CORRECTO
+grafica01_distribucion_resultados.png: disponible,True,True,CORRECTO
+grafica01_distribucion_resultados.png: integridad,True,True,CORRECTO
+grafica02_partidos_temporada.png: disponible,True,True,CORRECTO
+grafica02_partidos_temporada.png: integridad,True,True,CORRECTO
+grafica03_evolucion_goles.png: disponible,True,True,CORRECTO
+grafica03_evolucion_goles.png: integridad,True,True,CORRECTO
+grafica04_distribucion_goles.png: disponible,True,True,CORRECTO
+grafica04_distribucion_goles.png: integridad,True,True,CORRECTO
+grafica05_ranking_equipos.png: disponible,True,True,CORRECTO
+grafica05_ranking_equipos.png: integridad,True,True,CORRECTO
+grafica06_rendimiento_ofensivo_defensivo.png: disponible,True,True,CORRECTO
+grafica06_rendimiento_ofensivo_defensivo.png: integridad,True,True,CORRECTO
+grafica07_ventaja_localia.png: disponible,True,True,CORRECTO
+grafica07_ventaja_localia.png: integridad,True,True,CORRECTO
+grafica08_evolucion_equipos.png: disponible,True,True,CORRECTO
+grafica08_evolucion_equipos.png: integridad,True,True,CORRECTO
+grafica09_comparacion_modelos.png: disponible,True,True,CORRECTO
+grafica09_comparacion_modelos.png: integridad,True,True,CORRECTO
+grafica10_validacion_vs_prueba.png: disponible,True,True,CORRECTO
+grafica10_validacion_vs_prueba.png: integridad,True,True,CORRECTO
+grafica11_matrices_confusion.png: disponible,True,True,CORRECTO
+grafica11_matrices_confusion.png: integridad,True,True,CORRECTO
+grafica12_curvas_roc.png: disponible,True,True,CORRECTO
+grafica12_curvas_roc.png: integridad,True,True,CORRECTO
+grafica13_auc_logloss.png: disponible,True,True,CORRECTO
+grafica13_auc_logloss.png: integridad,True,True,CORRECTO
+grafica14_importancia_variables.png: disponible,True,True,CORRECTO
+grafica14_importancia_variables.png: integridad,True,True,CORRECTO
+grafica15_rendimiento_por_clase.png: disponible,True,True,CORRECTO
+grafica15_rendimiento_por_clase.png: integridad,True,True,CORRECTO
+grafica16_aciertos_errores.png: disponible,True,True,CORRECTO
+grafica16_aciertos_errores.png: integridad,True,True,CORRECTO
+Total de graficas integradas,16,16,CORRECTO

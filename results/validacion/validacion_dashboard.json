@@ -1,0 +1,665 @@
+{
+    "estado": "CORRECTO",
+    "archivos_principales": 5,
+    "tablas_analiticas": 9,
+    "tablas_metricas": 5,
+    "predicciones_verificadas": 680,
+    "graficas_verificadas": 16,
+    "total_comprobaciones": 109,
+    "comprobaciones": [
+        {
+            "comprobacion": "index.html: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "index.html: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "css/styles.css: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "css/styles.css: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "js/app.js: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "js/app.js: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "data/dashboard_data.json: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "data/dashboard_data.json: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "data/dashboard_data.js: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "data/dashboard_data.js: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Coincidencia entre JSON y JavaScript",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "partidos_originales",
+            "obtenido": 2876,
+            "esperado": 2876,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "partidos_procesados",
+            "obtenido": 2813,
+            "esperado": 2813,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "partidos_predictivos",
+            "obtenido": 2748,
+            "esperado": 2748,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "equipos",
+            "obtenido": 22,
+            "esperado": 22,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "temporadas",
+            "obtenido": 9,
+            "esperado": 9,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "goles",
+            "obtenido": 7467,
+            "esperado": 7467,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "variables_predictivas",
+            "obtenido": 43,
+            "esperado": 43,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "entrenamiento",
+            "obtenido": 2238,
+            "esperado": 2238,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "validacion",
+            "obtenido": 340,
+            "esperado": 340,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "prueba",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "configuraciones_entrenadas",
+            "obtenido": 23,
+            "esperado": 23,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "modelo_seleccionado",
+            "obtenido": "random_forest",
+            "esperado": "random_forest",
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "total_predicciones",
+            "obtenido": 680,
+            "esperado": 680,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "total_graficas",
+            "obtenido": 16,
+            "esperado": 16,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Tablas analiticas integradas",
+            "obtenido": 9,
+            "esperado": 9,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "enfrentamientos: registros",
+            "obtenido": 444,
+            "esperado": 444,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "enfrentamientos: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "equipos: registros",
+            "obtenido": 22,
+            "esperado": 22,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "equipos: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "fases: registros",
+            "obtenido": 6,
+            "esperado": 6,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "fases: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "general: registros",
+            "obtenido": 1,
+            "esperado": 1,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "general: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "goles: registros",
+            "obtenido": 11,
+            "esperado": 11,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "goles: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "historico: registros",
+            "obtenido": 163,
+            "esperado": 163,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "historico: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "localia: registros",
+            "obtenido": 22,
+            "esperado": 22,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "localia: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "resultados: registros",
+            "obtenido": 3,
+            "esperado": 3,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "resultados: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "temporadas: registros",
+            "obtenido": 9,
+            "esperado": 9,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "temporadas: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Tablas de metricas integradas",
+            "obtenido": 5,
+            "esperado": 5,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "experimentos_validacion: registros",
+            "obtenido": 24,
+            "esperado": 24,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "experimentos_validacion: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "mejores_modelos_validacion: registros",
+            "obtenido": 4,
+            "esperado": 4,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "mejores_modelos_validacion: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "metricas_prueba: registros",
+            "obtenido": 4,
+            "esperado": 4,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "metricas_prueba: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "metricas_clases_prueba: registros",
+            "obtenido": 12,
+            "esperado": 12,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "metricas_clases_prueba: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "importancia_variables: registros",
+            "obtenido": 86,
+            "esperado": 86,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "importancia_variables: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "baseline: registros",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "baseline: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "baseline: partidos diferentes",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "baseline: probabilidades correctas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "baseline: aciertos",
+            "obtenido": 83,
+            "esperado": 83,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: registros",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: partidos diferentes",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: probabilidades correctas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "logistic_regression: aciertos",
+            "obtenido": 85,
+            "esperado": 85,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: registros",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: partidos diferentes",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: probabilidades correctas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "decision_tree: aciertos",
+            "obtenido": 73,
+            "esperado": 73,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: registros",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: contenido",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: partidos diferentes",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: probabilidades correctas",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "random_forest: aciertos",
+            "obtenido": 76,
+            "esperado": 76,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Total de predicciones integradas",
+            "obtenido": 680,
+            "esperado": 680,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica01_distribucion_resultados.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica01_distribucion_resultados.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica02_partidos_temporada.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica02_partidos_temporada.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica03_evolucion_goles.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica03_evolucion_goles.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica04_distribucion_goles.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica04_distribucion_goles.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica05_ranking_equipos.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica05_ranking_equipos.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica06_rendimiento_ofensivo_defensivo.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica06_rendimiento_ofensivo_defensivo.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica07_ventaja_localia.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica07_ventaja_localia.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica08_evolucion_equipos.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica08_evolucion_equipos.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica09_comparacion_modelos.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica09_comparacion_modelos.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica10_validacion_vs_prueba.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica10_validacion_vs_prueba.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica11_matrices_confusion.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica11_matrices_confusion.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica12_curvas_roc.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica12_curvas_roc.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica13_auc_logloss.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica13_auc_logloss.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica14_importancia_variables.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica14_importancia_variables.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica15_rendimiento_por_clase.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica15_rendimiento_por_clase.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica16_aciertos_errores.png: disponible",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "grafica16_aciertos_errores.png: integridad",
+            "obtenido": true,
+            "esperado": true,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Total de graficas integradas",
+            "obtenido": 16,
+            "esperado": 16,
+            "estado": "CORRECTO"
+        }
+    ]
+}

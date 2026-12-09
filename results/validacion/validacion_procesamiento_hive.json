@@ -1,0 +1,328 @@
+{
+    "estado": "CORRECTO",
+    "registros_originales": 2876,
+    "registros_procesados": 2813,
+    "registros_excluidos": 63,
+    "porcentaje_conservado": 97.80945757997218,
+    "total_comprobaciones": 53,
+    "comprobaciones": [
+        {
+            "comprobacion": "Registros originales",
+            "obtenido": 2876,
+            "esperado": 2876,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Columnas originales",
+            "obtenido": 23,
+            "esperado": 23,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Partidos procesados",
+            "obtenido": 2813,
+            "esperado": 2813,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Columnas procesadas",
+            "obtenido": 22,
+            "esperado": 22,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Partidos excluidos",
+            "obtenido": 63,
+            "esperado": 63,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Conservacion de registros",
+            "obtenido": 2876,
+            "esperado": 2876,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Identificadores duplicados",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Identificadores compartidos con excluidos",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Identificadores originales recuperados",
+            "obtenido": 2876,
+            "esperado": 2876,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Identificadores ajenos al dataset",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Equipos diferentes",
+            "obtenido": 22,
+            "esperado": 22,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Temporadas diferentes",
+            "obtenido": 9,
+            "esperado": 9,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Partidos contra el mismo equipo",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Marcadores invalidos",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Inconsistencias en goles totales",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Inconsistencias en diferencia de goles",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Etiquetas inconsistentes",
+            "obtenido": 0,
+            "esperado": 0,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Goles locales",
+            "obtenido": 4236,
+            "esperado": 4236,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Goles visitantes",
+            "obtenido": 3231,
+            "esperado": 3231,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Goles totales",
+            "obtenido": 7467,
+            "esperado": 7467,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Maximo de goles en un partido",
+            "obtenido": 11,
+            "esperado": 11,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Victorias locales",
+            "obtenido": 1258,
+            "esperado": 1258,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Empates",
+            "obtenido": 761,
+            "esperado": 761,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Victorias visitantes",
+            "obtenido": 794,
+            "esperado": 794,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Hive: partidos totales",
+            "obtenido": 2813,
+            "esperado": 2813,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Hive: goles totales",
+            "obtenido": 7467,
+            "esperado": 7467,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Hive: goles locales",
+            "obtenido": 4236,
+            "esperado": 4236,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Hive: goles visitantes",
+            "obtenido": 3231,
+            "esperado": 3231,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Hive: resultado Victoria local",
+            "obtenido": 1258,
+            "esperado": 1258,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Hive: resultado Empate",
+            "obtenido": 761,
+            "esperado": 761,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Hive: resultado Victoria visitante",
+            "obtenido": 794,
+            "esperado": 794,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Temporada 2016",
+            "obtenido": 334,
+            "esperado": 334,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Temporada 2017",
+            "obtenido": 334,
+            "esperado": 334,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Temporada 2018",
+            "obtenido": 334,
+            "esperado": 334,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Temporada 2019",
+            "obtenido": 275,
+            "esperado": 275,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Temporada 2020",
+            "obtenido": 342,
+            "esperado": 342,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Temporada 2021",
+            "obtenido": 342,
+            "esperado": 342,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Temporada 2022",
+            "obtenido": 342,
+            "esperado": 342,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Temporada 2023",
+            "obtenido": 340,
+            "esperado": 340,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Temporada 2024",
+            "obtenido": 170,
+            "esperado": 170,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Hive: partidos en distribucion de goles",
+            "obtenido": 2813,
+            "esperado": 2813,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Hive: suma de goles por frecuencia",
+            "obtenido": 7467,
+            "esperado": 7467,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Hive: equipos registrados",
+            "obtenido": 22,
+            "esperado": 22,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Hive: participaciones de equipos",
+            "obtenido": 5626,
+            "esperado": 5626,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Hive: goles a favor",
+            "obtenido": 7467,
+            "esperado": 7467,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Hive: goles en contra",
+            "obtenido": 7467,
+            "esperado": 7467,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Hive: victorias y derrotas",
+            "obtenido": 2052,
+            "esperado": 2052,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Hive: participaciones en empates",
+            "obtenido": 1522,
+            "esperado": 1522,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Hive: partidos por fase",
+            "obtenido": 2813,
+            "esperado": 2813,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Hive: goles por fase",
+            "obtenido": 7467,
+            "esperado": 7467,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Hive: participaciones historicas",
+            "obtenido": 5626,
+            "esperado": 5626,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Hive: participaciones en enfrentamientos",
+            "obtenido": 5626,
+            "esperado": 5626,
+            "estado": "CORRECTO"
+        },
+        {
+            "comprobacion": "Hive: equipos con estadisticas de localia",
+            "obtenido": 22,
+            "esperado": 22,
+            "estado": "CORRECTO"
+        }
+    ]
+}
